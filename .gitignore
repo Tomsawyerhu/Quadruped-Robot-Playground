@@ -14,13 +14,15 @@ kit/
 craftbench/
 downloads/
 
-# Run outputs, logs, and local artifacts
+# Run outputs, logs, and scratch artifacts
 runs/
-results/
 logs/
 slurm-logs/
 *.log
 *.xlsx
+!results/
+!results/QuadrupedCodeBench_Evaluation_Summary.xlsx
+!results/metrics_summary.json
 
 # OS / Editor metadata
 .DS_Store

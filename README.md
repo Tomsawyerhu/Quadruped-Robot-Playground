@@ -85,6 +85,9 @@ Official benchmark suite, simulation runtime, and evaluation framework for **Qua
 ├── quadbench/
 │   ├── sandbox.py                     # Trusted bubblewrap + seccomp user-namespace launcher
 │   └── policy_worker.py               # Seccomp syscall filter & resource-limit bootstrap inside the jail
+├── results/
+│   ├── QuadrupedCodeBench_Evaluation_Summary.xlsx # Official 6-sheet benchmark & ablation results workbook
+│   └── metrics_summary.json           # Machine-readable JSON summary of all evaluated metrics
 └── scripts/
     ├── 00_install_and_prepare.sh      # Install Isaac Sim/Lab and prepare all 108-task scenes & Go2 assets
     ├── 01_run_llm_evaluation.sh       # Exp 1: 5 models x 2 harnesses x Action / Code-as-Policy (Table 2)
@@ -286,13 +289,13 @@ python3 code/segment_audit.py ./runs/smoke_qa06_quadloop --json
 
 All experiments in the paper are automated under [`scripts/`](./scripts). Every script accepts environment overrides (`MODELS`, `HARNESSES`, `TASKS`, `JOBS`, `CODEX_BIN`, `OUTPUT_ROOT`, `DRY_RUN=1`) so you can run the full 108-task benchmark or shard across multiple GPUs.
 
-| Paper Section / Table | Excel Sheet | Launch Script | Models | Harnesses | Configurations |
+| Paper Section / Table | Excel Sheet (`results/QuadrupedCodeBench_Evaluation_Summary.xlsx`) | Launch Script | Models | Harnesses | Configurations |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Sec. 4 / Table 2** | Sheet 1 (`1_LLM_Evaluation_108`) | `scripts/01_run_llm_evaluation.sh` | All 5 (`terra`, `flash`, `deepseek`, `qwen4`, `gemma`) | `react`, `codex` | `Action-as-Policy`, `Code-as-Policy` (2,160 episodes) |
-| **Sec. 6.1 / Table 3** | Sheet 2 (`2_Method_Results_108`) | `scripts/02_run_method_quadloop.sh` | 3 API (`terra`, `flash`, `deepseek`) | `react`, `codex` | `QuadLoop` (`Zoom + Map + Guard`, 648 episodes) |
-| **Sec. 6.2 / Table 4 & App.** | Sheet 3 (`3_Ablation_Results_108`) | `scripts/03_run_ablation_study.sh` | 3 API (`terra`, `flash`, `deepseek`) | `react` | `w/o Map`, `w/o Zoom`, `w/o Guard` (108 tasks & 3x50 subsets) |
-| **Sec. 6.3 / Table 5** | Sheet 4 (`4_Fair_Action_vs_Code_108`) | `scripts/04_run_action_transfer.sh` | 3 API (`terra`, `flash`, `deepseek`) | `react` | `Action+Zoom+Map` (324 episodes) |
-| **App. C & App. E** | Sheets 5 & 6 (`5_Failure_Analysis_108`, `6_IoU_Sensitivity_108`) | `scripts/05_evaluate_and_export_excel.sh` | All evaluated groups | `react`, `codex` | Search Failure Taxonomy, Submission Guard Audit, IoU `0.40..0.80` |
+| **Sec. 4 / Table 2** | Sheet 1 (`LLM_Evaluation_108`) | `scripts/01_run_llm_evaluation.sh` | All 5 (`terra`, `flash`, `deepseek`, `qwen4`, `gemma`) | `react`, `codex` | `Action-as-Policy`, `Code-as-Policy` (2,160 episodes) |
+| **Sec. 6.1 / Table 3** | Sheet 2 (`Method_Results_108`) | `scripts/02_run_method_quadloop.sh` | 3 API (`terra`, `flash`, `deepseek`) | `react`, `codex` | `QuadLoop` (`Zoom + Map + Guard`, 648 episodes) |
+| **Sec. 6.2 / Table 4 & App.** | Sheet 3 (`Ablation_Results_108`) | `scripts/03_run_ablation_study.sh` | 3 API (`terra`, `flash`, `deepseek`) | `react` | `w/o Map`, `w/o Zoom`, `w/o Guard` (108 tasks & 3x50 subsets) |
+| **Sec. 6.3 / Table 5** | Sheet 4 (`Fair_Action_vs_Code_108`) | `scripts/04_run_action_transfer.sh` | 3 API (`terra`, `flash`, `deepseek`) | `react` | `Action+Zoom+Map` (324 episodes) |
+| **App. C & App. E** | Sheets 5 & 6 (`Failure_Analysis_108`, `IoU_Sensitivity_108`) | `scripts/05_evaluate_and_export_excel.sh` | All evaluated groups | `react`, `codex` | Search Failure Taxonomy, Submission Guard Audit, IoU `0.40..0.80` |
 
 ---
 
@@ -382,11 +385,26 @@ python3 code/run_go2.py --root "$GO2_ROOT" --model terra --harness react \
 
 ---
 
-## 8. Offline Metric Computation & 6-Sheet Excel Reproduction
+## 8. Bundled Paper Results & Offline 6-Sheet Excel Reproduction
 
-`code/evaluate_and_build_excel.py` (wrapped by `scripts/05_evaluate_and_export_excel.sh`) computes all functional, inference-efficiency, safety, failure-analysis, and shape-IoU sensitivity metrics directly from raw episode directories and builds the 6-sheet Excel workbook (`QuadrupedCodeBench_Evaluation_Summary.xlsx`) plus `metrics_summary.json`.
+### Precomputed Paper Results (`results/`)
 
-Organize your completed 108-task runs under `<EVAL_WORKSPACE>/trajectories/` using the four paper experiment groups:
+The official paper evaluation results (evaluated at the default Target Search silhouette shape IoU threshold $\tau = 0.55$) are bundled directly under [`results/`](./results):
+
+- **[`results/QuadrupedCodeBench_Evaluation_Summary.xlsx`](./results/QuadrupedCodeBench_Evaluation_Summary.xlsx)**: Complete 6-sheet Excel workbook containing every main-text and appendix table:
+  1. **`LLM_Evaluation_108`** *(Section 4 / Table 2)*: All 5 models (`GPT-6.1-Terra`, `Qwen3.8-Flash`, `DeepSeek-Flash`, `Qwen4-35B-A3B`, `Gemma4-26B-A4B`) $\times$ 2 harnesses (`ReAct`, `Codex`) $\times$ 2 paradigms (`Action-as-Policy`, `Code-as-Policy`) across all 108 tasks (2,160 episodes), reporting per-task functional metrics, `Model Calls`, `Input`/`Output`/`Total` tokens, and safety rates (`FR`, `CCR`, `OCR`).
+  2. **`Method_Results_108`** *(Section 6.1 / Table 3)*: Paired comparison of `Action-as-Policy`, `Code-as-Policy`, and `QuadLoop` across the 3 API models and both harnesses (1,944 episodes).
+  3. **`Ablation_Results_108`** *(Section 6.2 / Table 4 & Appendix Subsets)*: ReAct leave-one-out component ablations (`Code-as-Policy`, `w/o Map`, `w/o Zoom`, `w/o Guard`, and full `QuadLoop`) on all 108 tasks (1,620 episodes) alongside 3-seed balanced 50-task subset mean $\pm$ std (`seeds = 42, 123, 2026`).
+  4. **`Fair_Action_vs_Code_108`** *(Section 6.3 / Table 5)*: Cross-paradigm transfer under ReAct comparing `Action-as-Policy`, `Action+Zoom+Map`, `Code-as-Policy`, `Code+Zoom+Map` (`w/o Guard`), and `QuadLoop` across the 3 API models (1,620 episodes).
+  5. **`Failure_Analysis_108`** *(Appendix C)*: Quantitative Target Search failure taxonomy (`Camera Seen`, `Model Seen`, candidate views, conditional miss rate, post-sighting target loss, joint move-and-submit, and mutually exclusive photo rejection categories) plus the `Submission Guard` interception and recovery audit.
+  6. **`IoU_Sensitivity_108`** *(Appendix E)*: Target Search `SR` and Overall `SR` sensitivity across 10 silhouette shape IoU thresholds $\tau \in \{0.40, 0.45, 0.50, 0.55, 0.58, 0.60, 0.65, 0.70, 0.75, 0.80\}$ (default $\tau = 0.55$).
+- **[`results/metrics_summary.json`](./results/metrics_summary.json)**: Machine-readable JSON export of all per-configuration, pooled, failure-taxonomy, and IoU-sensitivity metrics matching all 6 Excel sheets.
+
+### Reproducing the Workbook from Raw Episode Trajectories
+
+`code/evaluate_and_build_excel.py` (wrapped by `scripts/05_evaluate_and_export_excel.sh`) recomputes all metrics from scratch directly from raw episode logs and regenerates both `QuadrupedCodeBench_Evaluation_Summary.xlsx` and `metrics_summary.json`.
+
+Organize your evaluated 108-task runs under `<EVAL_WORKSPACE>/trajectories/` using the four experiment groups:
 
 ```text
 <EVAL_WORKSPACE>/
@@ -404,16 +422,6 @@ Then run:
 pip install openpyxl numpy pillow
 bash scripts/05_evaluate_and_export_excel.sh /abs/path/to/EVAL_WORKSPACE
 ```
-
-This generates:
-- `metrics_summary.json`: Machine-readable JSON containing all per-configuration and pooled metrics.
-- `QuadrupedCodeBench_Evaluation_Summary.xlsx` with 6 publication-aligned sheets:
-  1. `1_LLM_Evaluation_108`: Table 2 full functional, token/call cost, and safety breakdown across 5 models.
-  2. `2_Method_Results_108`: Table 3 comparison of Action-as-Policy, Code-as-Policy, and QuadLoop.
-  3. `3_Ablation_Results_108`: Table 4 108-task leave-one-out ablation study + 3-seed balanced 50-task subset mean $\pm$ std.
-  4. `4_Fair_Action_vs_Code_108`: Table 5 cross-paradigm transfer (`Action`, `Action+Zoom+Map`, `Code`, `Code+Zoom+Map`, `QuadLoop`).
-  5. `5_Failure_Analysis_108`: Quantitative Target Search failure taxonomy (`Camera Seen`, `Model Seen`, candidate views, post-sighting target loss, joint move-and-submit, mutually exclusive photo rejection causes) and `Submission Guard` interception/recovery audit.
-  6. `6_IoU_Sensitivity_108`: Target Search and Overall `SR` across 10 shape IoU thresholds $\tau \in \{0.40, 0.45, 0.50, 0.55, 0.58, 0.60, 0.65, 0.70, 0.75, 0.80\}$ (default $\tau = 0.55$).
 
 ---
 
