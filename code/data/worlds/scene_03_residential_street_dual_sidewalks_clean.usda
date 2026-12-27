@@ -1,0 +1,2047 @@
+#usda 1.0
+(
+    customLayerData = {
+        dictionary cameraSettings = {
+            dictionary Front = {
+                double3 position = (5, 0, 0)
+                double radius = 5
+            }
+            dictionary Perspective = {
+                double3 position = (-761.6904481557901, 489.1979350580643, 16.45933677469597)
+                double3 target = (-728.5519448179439, 493.5773126874682, 1.6448779067501942)
+            }
+            dictionary Right = {
+                double3 position = (0, -5, 0)
+                double radius = 5
+            }
+            dictionary Top = {
+                double3 position = (-717.339343937102, 417.3627719996576, 5.000000000000099)
+                double radius = 1176.57314453125
+            }
+            string boundCamera = "/OmniverseKit_Persp"
+        }
+        dictionary metricsAssembler = {
+            dictionary "/World/Advertising_board_350e89dbc298494ca1514c6d4baae992" = {
+            }
+            dictionary "/World/Advertising_board_3e62a6f01271441091d95a7e9f344fe1" = {
+            }
+            dictionary "/World/Advertising_board_3e62a6f01271441091d95a7e9f344fe1_01" = {
+            }
+            dictionary "/World/Advertising_board_61cad720676a41a98750f7bbf59b46e0" = {
+            }
+            dictionary "/World/Advertising_board_663d47d377394acd9b1f657334f78ee6" = {
+            }
+            dictionary "/World/Advertising_board_8e1f650189d84fb988edbe1d2775a101" = {
+            }
+            dictionary "/World/Advertising_board_8e1f650189d84fb988edbe1d2775a101_01" = {
+            }
+            dictionary "/World/Advertising_board_8e1f650189d84fb988edbe1d2775a101_02" = {
+            }
+            dictionary "/World/Advertising_board_a98a625c80784b318aad8f5f153aba3c" = {
+            }
+            dictionary "/World/AetherVortex" = {
+            }
+            dictionary "/World/American_Beech" = {
+            }
+            dictionary "/World/AuroraSonic" = {
+            }
+            dictionary "/World/Bench_43d3b29df5c8433b806e554db3dfcb9e" = {
+            }
+            dictionary "/World/Bench_7ab40267de694cb38bc10b35aaa02086" = {
+            }
+            dictionary "/World/Bench_7ab40267de694cb38bc10b35aaa02086_01" = {
+            }
+            dictionary "/World/Bench_7ab40267de694cb38bc10b35aaa02086_02" = {
+            }
+            dictionary "/World/Bench_9aecdbb725e84a1ab77642aa7767b383" = {
+            }
+            dictionary "/World/Bench_a6da0dff0f9b4a5a8e821c40b370a98f" = {
+            }
+            dictionary "/World/Bench_acf643ab6a4a4ef2b894abd59aebdf4d" = {
+            }
+            dictionary "/World/Bench_c18b73277d924fdbbee0cf28e6d9565a" = {
+            }
+            dictionary "/World/Bench_c214a03489fc4ef282091a3be557afbb" = {
+            }
+            dictionary "/World/Bench_c214a03489fc4ef282091a3be557afbb_01" = {
+            }
+            dictionary "/World/Bench_c214a03489fc4ef282091a3be557afbb_02" = {
+            }
+            dictionary "/World/Bench_c214a03489fc4ef282091a3be557afbb_03" = {
+            }
+            dictionary "/World/Bench_c214a03489fc4ef282091a3be557afbb_04" = {
+            }
+            dictionary "/World/Bench_c214a03489fc4ef282091a3be557afbb_05" = {
+            }
+            dictionary "/World/Bench_c214a03489fc4ef282091a3be557afbb_06" = {
+            }
+            dictionary "/World/Bench_c214a03489fc4ef282091a3be557afbb_07" = {
+            }
+            dictionary "/World/Bench_c214a03489fc4ef282091a3be557afbb_08" = {
+            }
+            dictionary "/World/Bicycle_0cee5bf9bbe74d0f9d5db3849ad70b86" = {
+            }
+            dictionary "/World/Bicycle_400d478205aa4c88a29ec317696dea76" = {
+            }
+            dictionary "/World/Bicycle_400d478205aa4c88a29ec317696dea76_01" = {
+            }
+            dictionary "/World/Bicycle_420c7ad1bd5b467c96ebc996a19f9fff" = {
+            }
+            dictionary "/World/Bicycle_495d15cf741849229ec9131c345f6c3e" = {
+            }
+            dictionary "/World/Bicycle_498702bf390a465893c21a6f9d7b7966" = {
+            }
+            dictionary "/World/Bicycle_692d4d1536f647acb6c7f652a99ecca7" = {
+            }
+            dictionary "/World/BikeMan_fbx" = {
+            }
+            dictionary "/World/Bollard_d4c506d643c64a6792085caf89675ede" = {
+            }
+            dictionary "/World/Bollard_d4c506d643c64a6792085caf89675ede_01" = {
+            }
+            dictionary "/World/Bollard_d4c506d643c64a6792085caf89675ede_02" = {
+            }
+            dictionary "/World/Bollard_d4c506d643c64a6792085caf89675ede_03" = {
+            }
+            dictionary "/World/Bollard_d4c506d643c64a6792085caf89675ede_04" = {
+            }
+            dictionary "/World/Bollard_d4c506d643c64a6792085caf89675ede_05" = {
+            }
+            dictionary "/World/Bollard_d4c506d643c64a6792085caf89675ede_06" = {
+            }
+            dictionary "/World/Bollard_d4c506d643c64a6792085caf89675ede_07" = {
+            }
+            dictionary "/World/Bollard_da5d88c473414c7b8734d1a4be7a91c4" = {
+            }
+            dictionary "/World/Bonsai_1053b1f8eeed4ca4b17227ed399c1b8f" = {
+            }
+            dictionary "/World/Bonsai_4ef1f5f0181e439bbe7de4cef9851103" = {
+            }
+            dictionary "/World/Bonsai_a148dc4ea44948138332b0d86c6f0851" = {
+            }
+            dictionary "/World/Building_0303c1cccb2e4546845b4581dca7e8f5" = {
+            }
+            dictionary "/World/Building_0303c1cccb2e4546845b4581dca7e8f5_01" = {
+            }
+            dictionary "/World/Building_0303c1cccb2e4546845b4581dca7e8f5_02" = {
+            }
+            dictionary "/World/Building_05229ac1d1f94e6c8cacaad91110c602" = {
+            }
+            dictionary "/World/Building_05229ac1d1f94e6c8cacaad91110c602_01" = {
+            }
+            dictionary "/World/Building_05229ac1d1f94e6c8cacaad91110c602_02" = {
+            }
+            dictionary "/World/Building_0a2b279c723c4a8a848a816430027bed" = {
+            }
+            dictionary "/World/Building_1fddcc3aa7354c21a0c1bd9d84411bee" = {
+            }
+            dictionary "/World/Building_234942f51b8d4405a7370b56aa182e2f" = {
+            }
+            dictionary "/World/Building_2ed8530340894145a235e98e5145061a" = {
+            }
+            dictionary "/World/Building_315756ab8c534a5b8212c55a5810398c" = {
+            }
+            dictionary "/World/Building_35df908b113d4599b185cd3ffb2be740" = {
+            }
+            dictionary "/World/Building_444d49afad63481691536b797283ed97" = {
+            }
+            dictionary "/World/Building_5b84941cb3bb4e3e868d2f157660e266" = {
+            }
+            dictionary "/World/Building_5b84941cb3bb4e3e868d2f157660e266_01" = {
+            }
+            dictionary "/World/Building_60595f5e3a7e4eaba79493989344d3c9" = {
+            }
+            dictionary "/World/Building_6751fd9141fd436c8ffa6a19518474ed" = {
+            }
+            dictionary "/World/Building_738972de7752491382457c068ab0a6ac" = {
+            }
+            dictionary "/World/Building_7458a492c7cc42358a1209aa5f7c7de0" = {
+            }
+            dictionary "/World/Building_7458a492c7cc42358a1209aa5f7c7de0_01" = {
+            }
+            dictionary "/World/Building_845ebddd346047a4aa0fc26ca06797fd" = {
+            }
+            dictionary "/World/Building_985ee9ee795740a284c3886d6b812b9e" = {
+            }
+            dictionary "/World/Building_992ee80b8f8c4bdab78e18a93a463371" = {
+            }
+            dictionary "/World/Building_9f9fdefacd4f494bad95aaf7867580cc" = {
+            }
+            dictionary "/World/Building_9feed409a1254723a510a18edb92535b" = {
+            }
+            dictionary "/World/Building_9feed409a1254723a510a18edb92535b_01" = {
+            }
+            dictionary "/World/Building_af72abe84fa042c6b19cae960abf04ab" = {
+            }
+            dictionary "/World/Building_b3295edbc6ee4023978c2209df0d9a35" = {
+            }
+            dictionary "/World/Building_b3295edbc6ee4023978c2209df0d9a35_01" = {
+            }
+            dictionary "/World/Building_caa43dbcbb3b4087b3c1c9a60560f33a" = {
+            }
+            dictionary "/World/Building_cef9a7217f00475db4a3743dd1c90412" = {
+            }
+            dictionary "/World/Building_cfddccc5a9884d1aaa4431c957c71e21" = {
+            }
+            dictionary "/World/Building_d67227ca6421499d849b753ff0844326" = {
+            }
+            dictionary "/World/Building_dbe3278250244ec08fb3e58518bfcfc8" = {
+            }
+            dictionary "/World/Building_e7390aa8b980439e8913aa98af85116c" = {
+            }
+            dictionary "/World/Building_e7390aa8b980439e8913aa98af85116c_01" = {
+            }
+            dictionary "/World/Building_f7d7b826a4da46eab908d6e64a988f9f" = {
+            }
+            dictionary "/World/Bus" = {
+            }
+            dictionary "/World/Bus_01" = {
+            }
+            dictionary "/World/Bus_02" = {
+            }
+            dictionary "/World/Bus_03" = {
+            }
+            dictionary "/World/Bus_e73c8b9cf1d94ab586a88e2771b856a0" = {
+            }
+            dictionary "/World/Bus_stop_1ff7401eb178451b94257d1f8f15fd62" = {
+            }
+            dictionary "/World/Bus_stop_2452f94c2fc7421dbfd19ef34697516a" = {
+            }
+            dictionary "/World/Bus_stop_248d06eb61644befbd0bc737e0bf3a68" = {
+            }
+            dictionary "/World/Bus_stop_27f814e6b1854d149a639433e9ba9b7c" = {
+            }
+            dictionary "/World/Bus_stop_2fcace598c9948e69e18cbc918f3dc40" = {
+            }
+            dictionary "/World/Bus_stop_3049fe7614c54f2293331a01da1d5188" = {
+            }
+            dictionary "/World/Bus_stop_30863552ae0a47f49d563cb930a2a837" = {
+            }
+            dictionary "/World/Bus_stop_31029e80b09048cbb386e36b2da47d70" = {
+            }
+            dictionary "/World/Bus_stop_3417e72752874ee78df072f65e7ad3c0" = {
+            }
+            dictionary "/World/Bus_stop_367e79c033a64425b9c98755f20267d4" = {
+            }
+            dictionary "/World/Bus_stop_39feb58bdccf489d86a5432d2b63044f" = {
+            }
+            dictionary "/World/Bus_stop_ca34201672274769a6ae1d59c9443bb6" = {
+            }
+            dictionary "/World/Bus_stop_d34c76987fdd442c97449ed098d402a6" = {
+            }
+            dictionary "/World/Bus_stop_f1d57e4747e84faabbb5bcbad6be72e2" = {
+            }
+            dictionary "/World/Caravan_0d1b1ff7d7b54af9b6b16fd0ef349904" = {
+            }
+            dictionary "/World/Caravan_bc096d0ad5c64ac1a48647200fd559c2" = {
+            }
+            dictionary "/World/Caravan_bc096d0ad5c64ac1a48647200fd559c2_01" = {
+            }
+            dictionary "/World/Chair_3f3ee423cbc245d98f0a93ec773680f5" = {
+            }
+            dictionary "/World/Chinese_Juniper" = {
+            }
+            dictionary "/World/Cirrus" = {
+            }
+            dictionary "/World/Common_Apple" = {
+            }
+            dictionary "/World/Crossover" = {
+            }
+            dictionary "/World/Crossover_01" = {
+            }
+            dictionary "/World/Crossover_02" = {
+            }
+            dictionary "/World/Crossover_03" = {
+            }
+            dictionary "/World/Crossover_04" = {
+            }
+            dictionary "/World/Douglas_Fir" = {
+            }
+            dictionary "/World/ElectraNova" = {
+            }
+            dictionary "/World/Fence_269eab8c60494252baf51b50aed0781b" = {
+            }
+            dictionary "/World/Fence_269eab8c60494252baf51b50aed0781b_01" = {
+            }
+            dictionary "/World/Fence_269eab8c60494252baf51b50aed0781b_02" = {
+            }
+            dictionary "/World/Fence_269eab8c60494252baf51b50aed0781b_03" = {
+            }
+            dictionary "/World/Fence_269eab8c60494252baf51b50aed0781b_04" = {
+            }
+            dictionary "/World/Fence_269eab8c60494252baf51b50aed0781b_05" = {
+            }
+            dictionary "/World/Fence_269eab8c60494252baf51b50aed0781b_06" = {
+            }
+            dictionary "/World/Fence_269eab8c60494252baf51b50aed0781b_07" = {
+            }
+            dictionary "/World/Fence_269eab8c60494252baf51b50aed0781b_08" = {
+            }
+            dictionary "/World/Fence_269eab8c60494252baf51b50aed0781b_09" = {
+            }
+            dictionary "/World/Fence_269eab8c60494252baf51b50aed0781b_10" = {
+            }
+            dictionary "/World/Fence_269eab8c60494252baf51b50aed0781b_11" = {
+            }
+            dictionary "/World/Fence_2ae34f8c74cc4d04bd6b6fc4f5fe5a8b" = {
+                string write_layer = "metrics:UnitsAdjust-77f44ef75ec560230c00767bcd28cc37.metricsAssembler"
+            }
+            dictionary "/World/Fence_2ae34f8c74cc4d04bd6b6fc4f5fe5a8b_01" = {
+                string write_layer = "metrics:UnitsAdjust-77f44ef75ec560230c00767bcd28cc37.metricsAssembler"
+            }
+            dictionary "/World/Fence_2ae34f8c74cc4d04bd6b6fc4f5fe5a8b_02" = {
+                string write_layer = "metrics:UnitsAdjust-77f44ef75ec560230c00767bcd28cc37.metricsAssembler"
+            }
+            dictionary "/World/Fire_hydrant_b52a83d7ef684da6be0d4a0aca818553" = {
+            }
+            dictionary "/World/Fire_hydrant_b52a83d7ef684da6be0d4a0aca818553_01" = {
+            }
+            dictionary "/World/Fire_hydrant_b52a83d7ef684da6be0d4a0aca818553_02" = {
+            }
+            dictionary "/World/Fire_hydrant_b52a83d7ef684da6be0d4a0aca818553_03" = {
+            }
+            dictionary "/World/Fire_hydrant_b52a83d7ef684da6be0d4a0aca818553_04" = {
+            }
+            dictionary "/World/Hatchback1" = {
+            }
+            dictionary "/World/Hatchback1_01" = {
+            }
+            dictionary "/World/Hatchback1_02" = {
+            }
+            dictionary "/World/Lamp_post_4d3388e65a324342b6a13b1bff16b3ed" = {
+            }
+            dictionary "/World/Lamp_post_55434f4105444a2f933492cf3210a267" = {
+            }
+            dictionary "/World/Lamp_post_584b4d12237d4cf1863bf0a5a8fe4748" = {
+            }
+            dictionary "/World/Lamp_post_584b4d12237d4cf1863bf0a5a8fe4748_01" = {
+            }
+            dictionary "/World/Lamp_post_584b4d12237d4cf1863bf0a5a8fe4748_02" = {
+            }
+            dictionary "/World/Lamp_post_584b4d12237d4cf1863bf0a5a8fe4748_03" = {
+            }
+            dictionary "/World/Lamp_post_584b4d12237d4cf1863bf0a5a8fe4748_04" = {
+            }
+            dictionary "/World/Lamp_post_584b4d12237d4cf1863bf0a5a8fe4748_05" = {
+            }
+            dictionary "/World/Lamp_post_584b4d12237d4cf1863bf0a5a8fe4748_06" = {
+            }
+            dictionary "/World/Lamp_post_584b4d12237d4cf1863bf0a5a8fe4748_07" = {
+            }
+            dictionary "/World/Lamp_post_584b4d12237d4cf1863bf0a5a8fe4748_08" = {
+            }
+            dictionary "/World/Lamp_post_7a0d39ce643641ca979a8e9a0c134dd2" = {
+            }
+            dictionary "/World/Lamp_post_a41a06b13d48454a82273310c7aaa175" = {
+            }
+            dictionary "/World/Lamp_post_a41a06b13d48454a82273310c7aaa175_01" = {
+            }
+            dictionary "/World/Lamp_post_a41a06b13d48454a82273310c7aaa175_02" = {
+            }
+            dictionary "/World/Lamp_post_a41a06b13d48454a82273310c7aaa175_03" = {
+            }
+            dictionary "/World/Lamp_post_a41a06b13d48454a82273310c7aaa175_04" = {
+            }
+            dictionary "/World/Lamp_post_a41a06b13d48454a82273310c7aaa175_05" = {
+            }
+            dictionary "/World/Lamp_post_a41a06b13d48454a82273310c7aaa175_06" = {
+            }
+            dictionary "/World/Lamp_post_a41a06b13d48454a82273310c7aaa175_07" = {
+            }
+            dictionary "/World/Lamp_post_a41a06b13d48454a82273310c7aaa175_08" = {
+            }
+            dictionary "/World/Lamp_post_c817edd328044f579a302cf2c7e3c3bf" = {
+            }
+            dictionary "/World/Lamp_post_cd9f1ad90336417e8d0f48e1d11e2f22" = {
+            }
+            dictionary "/World/Lamp_post_cd9f1ad90336417e8d0f48e1d11e2f22_01" = {
+            }
+            dictionary "/World/Lamp_post_cd9f1ad90336417e8d0f48e1d11e2f22_02" = {
+            }
+            dictionary "/World/Lamp_post_cd9f1ad90336417e8d0f48e1d11e2f22_03" = {
+            }
+            dictionary "/World/Lamp_post_cd9f1ad90336417e8d0f48e1d11e2f22_04" = {
+            }
+            dictionary "/World/Lamp_post_cd9f1ad90336417e8d0f48e1d11e2f22_05" = {
+            }
+            dictionary "/World/Lamp_post_cd9f1ad90336417e8d0f48e1d11e2f22_06" = {
+            }
+            dictionary "/World/Lamp_post_cd9f1ad90336417e8d0f48e1d11e2f22_07" = {
+            }
+            dictionary "/World/Lamp_post_cd9f1ad90336417e8d0f48e1d11e2f22_08" = {
+            }
+            dictionary "/World/Lamp_post_cd9f1ad90336417e8d0f48e1d11e2f22_09" = {
+            }
+            dictionary "/World/Lamp_post_cd9f1ad90336417e8d0f48e1d11e2f22_10" = {
+            }
+            dictionary "/World/Lamp_post_cd9f1ad90336417e8d0f48e1d11e2f22_11" = {
+            }
+            dictionary "/World/Lamp_post_cd9f1ad90336417e8d0f48e1d11e2f22_12" = {
+            }
+            dictionary "/World/Lamp_post_cd9f1ad90336417e8d0f48e1d11e2f22_13" = {
+            }
+            dictionary "/World/Lamp_post_cd9f1ad90336417e8d0f48e1d11e2f22_14" = {
+            }
+            dictionary "/World/Lamp_post_cd9f1ad90336417e8d0f48e1d11e2f22_15" = {
+            }
+            dictionary "/World/Lamp_post_cd9f1ad90336417e8d0f48e1d11e2f22_16" = {
+            }
+            dictionary "/World/Lamp_post_cd9f1ad90336417e8d0f48e1d11e2f22_17" = {
+            }
+            dictionary "/World/Lamp_post_cd9f1ad90336417e8d0f48e1d11e2f22_18" = {
+            }
+            dictionary "/World/Lamp_post_cd9f1ad90336417e8d0f48e1d11e2f22_19" = {
+            }
+            dictionary "/World/Lamp_post_cd9f1ad90336417e8d0f48e1d11e2f22_20" = {
+            }
+            dictionary "/World/Lamp_post_cd9f1ad90336417e8d0f48e1d11e2f22_21" = {
+            }
+            dictionary "/World/Lamp_post_cd9f1ad90336417e8d0f48e1d11e2f22_22" = {
+            }
+            dictionary "/World/Lamp_post_cd9f1ad90336417e8d0f48e1d11e2f22_23" = {
+            }
+            dictionary "/World/Lamp_post_cd9f1ad90336417e8d0f48e1d11e2f22_24" = {
+            }
+            dictionary "/World/Lamp_post_cd9f1ad90336417e8d0f48e1d11e2f22_25" = {
+            }
+            dictionary "/World/Lamp_post_cd9f1ad90336417e8d0f48e1d11e2f22_26" = {
+            }
+            dictionary "/World/Lamp_post_cd9f1ad90336417e8d0f48e1d11e2f22_27" = {
+            }
+            dictionary "/World/Lamp_post_cd9f1ad90336417e8d0f48e1d11e2f22_28" = {
+            }
+            dictionary "/World/Lamp_post_cd9f1ad90336417e8d0f48e1d11e2f22_29" = {
+            }
+            dictionary "/World/Lamp_post_cd9f1ad90336417e8d0f48e1d11e2f22_30" = {
+            }
+            dictionary "/World/Lamp_post_e937afc06a1643f3bac57da9aec9e308" = {
+            }
+            dictionary "/World/Mailbox_6cf41ee1a60143efb983b74c0d69a9a4" = {
+            }
+            dictionary "/World/Mailbox_6cf41ee1a60143efb983b74c0d69a9a4_01" = {
+            }
+            dictionary "/World/Mailbox_a3b4bc95daf243f1a95b37d4d5880856" = {
+            }
+            dictionary "/World/Mailbox_ca4040f4585b4fd6b24cf5163e6b1970" = {
+            }
+            dictionary "/World/Manhole_cover_09e48a15470a42dfa9c176811b839b2e" = {
+            }
+            dictionary "/World/Manhole_cover_09e48a15470a42dfa9c176811b839b2e_01" = {
+            }
+            dictionary "/World/Manhole_cover_09e48a15470a42dfa9c176811b839b2e_02" = {
+            }
+            dictionary "/World/Manhole_cover_121e288aa1474104be4a338e077cd64d" = {
+            }
+            dictionary "/World/Manhole_cover_8a98235305cf47d69e3906ee537cdd15" = {
+            }
+            dictionary "/World/Overcast" = {
+            }
+            dictionary "/World/SM_TrashbagB" = {
+            }
+            dictionary "/World/SM_Trashcan" = {
+            }
+            dictionary "/World/SUV" = {
+            }
+            dictionary "/World/SUV_01" = {
+            }
+            dictionary "/World/SUV_02" = {
+            }
+            dictionary "/World/SUV_03" = {
+            }
+            dictionary "/World/SUV_04" = {
+            }
+            dictionary "/World/Scarlet_Oak" = {
+            }
+            dictionary "/World/Scooter_4049849e40ea465187c952a9a716a59a" = {
+            }
+            dictionary "/World/Scooter_566854b2a6d44940826305abcce68bd0" = {
+            }
+            dictionary "/World/Scooter_566854b2a6d44940826305abcce68bd0_01" = {
+            }
+            dictionary "/World/Scooter_7511320c578f4d60b6592e4d983da560" = {
+            }
+            dictionary "/World/Scooter_9058318d01f447838b02626e3156f619" = {
+            }
+            dictionary "/World/Scooter_c1f30f3ce2f14c7d9041cd021857f717" = {
+            }
+            dictionary "/World/Scooter_ca14b71b328a4ba68d1f546c0b7dd11d" = {
+            }
+            dictionary "/World/Scooter_cf2018e19a5b461193207fd5bf5974ad" = {
+            }
+            dictionary "/World/Scooter_d14da2b4b7fb4b919d8ba6192dff9f96" = {
+            }
+            dictionary "/World/Scooter_d3f8b5e4fbec4ec0bab553d120183736" = {
+            }
+            dictionary "/World/Scooter_d5c2dc1a72db4e05af3a684bf20199b3" = {
+            }
+            dictionary "/World/Scooter_f83d2b5fa4e34776a589d49366666879" = {
+            }
+            dictionary "/World/Scooter_fcbe5ba7705f4342acabfecaf6dcb4a7" = {
+            }
+            dictionary "/World/Sportcar" = {
+            }
+            dictionary "/World/Sportcar_01" = {
+            }
+            dictionary "/World/Sportcar_02" = {
+            }
+            dictionary "/World/Sportcar_03" = {
+            }
+            dictionary "/World/Sportcar_04" = {
+            }
+            dictionary "/World/Sportcar_05" = {
+            }
+            dictionary "/World/Sportcar_06" = {
+            }
+            dictionary "/World/Table_084abb55d6824f0fb9a6528f4eebc94f" = {
+            }
+            dictionary "/World/Table_0a747dd101d24ac9bea930d4c00fc61b" = {
+            }
+            dictionary "/World/Table_2c363759c6dc426bbd1cb10a0ef7d035" = {
+            }
+            dictionary "/World/Table_3e658dd6b2394616b1bb80ff1d509516" = {
+            }
+            dictionary "/World/Table_82b1fd6c50d44ddba04e4ca2ff451802" = {
+            }
+            dictionary "/World/Table_83baed81f7f945578aa15a7110b84a68" = {
+            }
+            dictionary "/World/Table_83baed81f7f945578aa15a7110b84a68_01" = {
+            }
+            dictionary "/World/Table_92f4018a96b9474aa8c0ba146e4f8b7a" = {
+            }
+            dictionary "/World/Table_c3fae288a3de45f89bee0d1bdfbfe675" = {
+            }
+            dictionary "/World/Telephone_booth_0fdfe616df064592b8c5ea8ed632e248" = {
+            }
+            dictionary "/World/Telephone_booth_1098f2ad36a947ad8dda202c9a6114b6" = {
+            }
+            dictionary "/World/Telephone_booth_2c7977b3bac34426ab0ca6d3ef42984d" = {
+            }
+            dictionary "/World/Telephone_booth_6eae0ad6204747f683cae4012dc3f8ce" = {
+            }
+            dictionary "/World/Telephone_booth_869366d687b94193a625a84040db4a64" = {
+            }
+            dictionary "/World/Telephone_booth_993b70f1fb2540d4b3f9711ff457e04e" = {
+            }
+            dictionary "/World/Telephone_booth_b9033372814b421a8fb225990c8f2226" = {
+            }
+            dictionary "/World/Traffic_light_248d06eb61644befbd0bc737e0bf3a68" = {
+            }
+            dictionary "/World/Traffic_light_25734349111e4d01a64f9805c4fab0d8" = {
+            }
+            dictionary "/World/Traffic_light_27480a74b2394e17a6c8a60a4689f51a" = {
+            }
+            dictionary "/World/Traffic_light_2f720ea69cb2407ba8598c02305ce524" = {
+            }
+            dictionary "/World/Traffic_light_30f361478c8143fbb463dcf9b2a0cb61" = {
+            }
+            dictionary "/World/Traffic_light_31bebc39a5a0470983dc26e72d5cb68e" = {
+            }
+            dictionary "/World/Traffic_light_51e10b3176ed4554bcc5ce306f8de3ee" = {
+            }
+            dictionary "/World/Traffic_light_525722b75cca448ea57df110a9d5df84" = {
+            }
+            dictionary "/World/Traffic_light_6f50614649a24b908634710dc65992a7" = {
+            }
+            dictionary "/World/Traffic_light_7b86bedf64c04e15a0e01a84d29ea93d" = {
+            }
+            dictionary "/World/Traffic_light_7c70f93203c0497d9a3c7404a1581bd6" = {
+            }
+            dictionary "/World/Traffic_light_7da97e81a45346cfad4a8e1ec47994ab" = {
+            }
+            dictionary "/World/Traffic_light_91e0f0d9601f48baaf9b3524578bd854" = {
+            }
+            dictionary "/World/Traffic_light_aeed7931c96a4428aa8ff71eb398ee43" = {
+            }
+            dictionary "/World/Traffic_light_aeed7931c96a4428aa8ff71eb398ee43_01" = {
+            }
+            dictionary "/World/Traffic_light_b066e72f53324d3180dfb7960f12b877" = {
+            }
+            dictionary "/World/Traffic_light_b066e72f53324d3180dfb7960f12b877_01" = {
+            }
+            dictionary "/World/Traffic_light_b066e72f53324d3180dfb7960f12b877_02" = {
+            }
+            dictionary "/World/Traffic_light_b066e72f53324d3180dfb7960f12b877_03" = {
+            }
+            dictionary "/World/Traffic_light_dc39ecedc7be4fe0a1aa48841e268eaf" = {
+            }
+            dictionary "/World/Traffic_sign_6cce0016ca3845c79b73b36a3208d94d" = {
+            }
+            dictionary "/World/Traffic_sign_7da97e81a45346cfad4a8e1ec47994ab" = {
+            }
+            dictionary "/World/TrashCan_0e0a38f2d5424c00b7ce9a121a4d4017" = {
+            }
+            dictionary "/World/TrashCan_0e0a38f2d5424c00b7ce9a121a4d4017_01" = {
+            }
+            dictionary "/World/TrashCan_327df22c26dd458bb1ea63d89a254b91" = {
+            }
+            dictionary "/World/TrashCan_685c0c5a9c3f4144993c4f146a527d8d" = {
+            }
+            dictionary "/World/TrashCan_685c0c5a9c3f4144993c4f146a527d8d_01" = {
+            }
+            dictionary "/World/Tree1" = {
+            }
+            dictionary "/World/Tree10" = {
+            }
+            dictionary "/World/Tree10_01" = {
+            }
+            dictionary "/World/Tree10_02" = {
+            }
+            dictionary "/World/Tree10_03" = {
+            }
+            dictionary "/World/Tree10_04" = {
+            }
+            dictionary "/World/Tree10_05" = {
+            }
+            dictionary "/World/Tree10_07" = {
+            }
+            dictionary "/World/Tree10_08" = {
+            }
+            dictionary "/World/Tree10_09" = {
+            }
+            dictionary "/World/Tree10_10" = {
+            }
+            dictionary "/World/Tree10_11" = {
+            }
+            dictionary "/World/Tree10_12" = {
+            }
+            dictionary "/World/Tree11" = {
+            }
+            dictionary "/World/Tree11_01" = {
+            }
+            dictionary "/World/Tree11_02" = {
+            }
+            dictionary "/World/Tree11_03" = {
+            }
+            dictionary "/World/Tree11_04" = {
+            }
+            dictionary "/World/Tree11_05" = {
+            }
+            dictionary "/World/Tree11_06" = {
+            }
+            dictionary "/World/Tree11_07" = {
+            }
+            dictionary "/World/Tree11_08" = {
+            }
+            dictionary "/World/Tree11_09" = {
+            }
+            dictionary "/World/Tree11_22" = {
+            }
+            dictionary "/World/Tree11_23" = {
+            }
+            dictionary "/World/Tree11_24" = {
+            }
+            dictionary "/World/Tree11_25" = {
+            }
+            dictionary "/World/Tree11_26" = {
+            }
+            dictionary "/World/Tree1_01" = {
+            }
+            dictionary "/World/Tree1_02" = {
+            }
+            dictionary "/World/Tree1_03" = {
+            }
+            dictionary "/World/Tree1_04" = {
+            }
+            dictionary "/World/Tree2_04" = {
+            }
+            dictionary "/World/Tree2_05" = {
+            }
+            dictionary "/World/Tree2_06" = {
+            }
+            dictionary "/World/Tree2_07" = {
+            }
+            dictionary "/World/Tree3" = {
+            }
+            dictionary "/World/Tree3_01" = {
+            }
+            dictionary "/World/Tree3_02" = {
+            }
+            dictionary "/World/Tree3_03" = {
+            }
+            dictionary "/World/Tree3_04" = {
+            }
+            dictionary "/World/Tree3_05" = {
+            }
+            dictionary "/World/Tree3_06" = {
+            }
+            dictionary "/World/Tree3_07" = {
+            }
+            dictionary "/World/Tree3_08" = {
+            }
+            dictionary "/World/Tree3_09" = {
+            }
+            dictionary "/World/Tree3_17" = {
+            }
+            dictionary "/World/Tree3_18" = {
+            }
+            dictionary "/World/Tree3_19" = {
+            }
+            dictionary "/World/Tree3_20" = {
+            }
+            dictionary "/World/Tree3_21" = {
+            }
+            dictionary "/World/Tree4" = {
+            }
+            dictionary "/World/Tree4_01" = {
+            }
+            dictionary "/World/Tree4_02" = {
+            }
+            dictionary "/World/Tree4_03" = {
+            }
+            dictionary "/World/Tree4_08" = {
+            }
+            dictionary "/World/Tree4_09" = {
+            }
+            dictionary "/World/Tree4_10" = {
+            }
+            dictionary "/World/Tree4_11" = {
+            }
+            dictionary "/World/Tree4_12" = {
+            }
+            dictionary "/World/Tree4_13" = {
+            }
+            dictionary "/World/Tree4_14" = {
+            }
+            dictionary "/World/Tree4_15" = {
+            }
+            dictionary "/World/Tree5" = {
+            }
+            dictionary "/World/Tree5_01" = {
+            }
+            dictionary "/World/Tree5_02" = {
+            }
+            dictionary "/World/Tree5_03" = {
+            }
+            dictionary "/World/Tree5_04" = {
+            }
+            dictionary "/World/Tree5_05" = {
+            }
+            dictionary "/World/Tree6" = {
+            }
+            dictionary "/World/Tree6_01" = {
+            }
+            dictionary "/World/Tree6_02" = {
+            }
+            dictionary "/World/Tree6_03" = {
+            }
+            dictionary "/World/Tree6_04" = {
+            }
+            dictionary "/World/Tree6_05" = {
+            }
+            dictionary "/World/Tree6_06" = {
+            }
+            dictionary "/World/Tree6_07" = {
+            }
+            dictionary "/World/Tree6_08" = {
+            }
+            dictionary "/World/Tree6_09" = {
+            }
+            dictionary "/World/Tree6_18" = {
+            }
+            dictionary "/World/Tree6_19" = {
+            }
+            dictionary "/World/Tree6_20" = {
+            }
+            dictionary "/World/Tree7" = {
+            }
+            dictionary "/World/Tree7_01" = {
+            }
+            dictionary "/World/Tree7_02" = {
+            }
+            dictionary "/World/Tree7_03" = {
+            }
+            dictionary "/World/Tree7_04" = {
+            }
+            dictionary "/World/Tree7_05" = {
+            }
+            dictionary "/World/Tree7_06" = {
+            }
+            dictionary "/World/Tree7_07" = {
+            }
+            dictionary "/World/Tree7_08" = {
+            }
+            dictionary "/World/Tree7_09" = {
+            }
+            dictionary "/World/Tree8" = {
+            }
+            dictionary "/World/Tree8_01" = {
+            }
+            dictionary "/World/Tree8_02" = {
+            }
+            dictionary "/World/Tree8_03" = {
+            }
+            dictionary "/World/Tree8_04" = {
+            }
+            dictionary "/World/Tree8_05" = {
+            }
+            dictionary "/World/Tree8_06" = {
+            }
+            dictionary "/World/Tree8_07" = {
+            }
+            dictionary "/World/Tree8_08" = {
+            }
+            dictionary "/World/Tree8_21" = {
+            }
+            dictionary "/World/Tree8_22" = {
+            }
+            dictionary "/World/Tree8_23" = {
+            }
+            dictionary "/World/Tree8_24" = {
+            }
+            dictionary "/World/Tree8_25" = {
+            }
+            dictionary "/World/Tree9" = {
+            }
+            dictionary "/World/Tree9_01" = {
+            }
+            dictionary "/World/Tree9_02" = {
+            }
+            dictionary "/World/Tree9_03" = {
+            }
+            dictionary "/World/Tree9_04" = {
+            }
+            dictionary "/World/Tree9_05" = {
+            }
+            dictionary "/World/Tree9_06" = {
+            }
+            dictionary "/World/Tree9_07" = {
+            }
+            dictionary "/World/Tree9_08" = {
+            }
+            dictionary "/World/Tree9_09" = {
+            }
+            dictionary "/World/Tree9_16" = {
+            }
+            dictionary "/World/Tree9_17" = {
+            }
+            dictionary "/World/Tree9_18" = {
+            }
+            dictionary "/World/Tree9_19" = {
+            }
+            dictionary "/World/Tree9_20" = {
+            }
+            dictionary "/World/Tree9_21" = {
+            }
+            dictionary "/World/Tree9_22" = {
+            }
+            dictionary "/World/Tree_0918412ae8ce463192b117e5b901c81c" = {
+            }
+            dictionary "/World/Tree_1f96dd69bd714542b8ad93ad17dadf27" = {
+            }
+            dictionary "/World/Tree_344718eb9a83419e9f816253edcf3b7b" = {
+            }
+            dictionary "/World/Tree_3ec75ea77a4d4ffc8ea2dc9744580151" = {
+            }
+            dictionary "/World/Tree_43e343d8c83f4c0d8c7424e43edbf5c9" = {
+            }
+            dictionary "/World/Tree_4886701e316b4d21bb4ff56080d05a27" = {
+            }
+            dictionary "/World/Tree_5761dc5e469b42898d95bd8c0c814c9e" = {
+            }
+            dictionary "/World/Tree_59601f2f73b84b5d951647b15aa2ea81" = {
+            }
+            dictionary "/World/Tree_60cee0b63e4742d2a904d63609870621" = {
+            }
+            dictionary "/World/Tree_6328df8a0f214143a880a72b86db2ab4" = {
+            }
+            dictionary "/World/Tree_66075081e89f41f993161218dce12c64" = {
+            }
+            dictionary "/World/Tree_66075081e89f41f993161218dce12c64_01" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_01" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_02" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_03" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_04" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_05" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_06" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_07" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_08" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_09" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_10" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_11" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_12" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_13" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_14" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_15" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_16" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_17" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_18" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_19" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_20" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_21" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_22" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_23" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_24" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_25" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_26" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_27" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_28" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_29" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_30" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_31" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_32" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_33" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_34" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_35" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_36" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_37" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_38" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_39" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_40" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_41" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_42" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_43" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_44" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_45" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_46" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_47" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_48" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_49" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_50" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_51" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_52" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_53" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_54" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_55" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_56" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_57" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_58" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_59" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_60" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_61" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_62" = {
+            }
+            dictionary "/World/Tree_728be0af32654c3eb235e1ff8659a417_63" = {
+            }
+            dictionary "/World/Tree_75e82512822841d9b758d26f56da4cb4" = {
+            }
+            dictionary "/World/Tree_7ce5b68f34834372aa3c49540793bf56" = {
+            }
+            dictionary "/World/Tree_7d8cb01c1a3e4735940a8c73f4223c52" = {
+            }
+            dictionary "/World/Tree_80c6afd83fcd496fb779c19a07335575" = {
+            }
+            dictionary "/World/Tree_80c6afd83fcd496fb779c19a07335575_01" = {
+            }
+            dictionary "/World/Tree_81746515b5a94e71a60ec18aa4583f83" = {
+            }
+            dictionary "/World/Tree_851ebedd82264f5b9b5d0a38af10f2e3" = {
+            }
+            dictionary "/World/Tree_8b4f2938bcdf43d0a84834ebca200979" = {
+            }
+            dictionary "/World/Tree_c529315762d04ae5878daddf1cd5489c" = {
+            }
+            dictionary "/World/Tree_c55bfe9f6ff94d1d94443796b3b320a5" = {
+            }
+            dictionary "/World/Tree_c73983ac9d5b49eaacbbe260dc39176b" = {
+            }
+            dictionary "/World/Tree_f678f5f553e4488b91234bbb2f9cf8ae" = {
+            }
+            dictionary "/World/Tree_f70a95844f3d40b9b7fac241a71f9cd8" = {
+            }
+            dictionary "/World/Van" = {
+            }
+            dictionary "/World/Van_01" = {
+            }
+            dictionary "/World/Van_02" = {
+            }
+            dictionary "/World/Vending_machine_349728c47f7e4f28b8cad5d86a9a38c2" = {
+            }
+            dictionary "/World/Vending_machine_349728c47f7e4f28b8cad5d86a9a38c2_01" = {
+            }
+            dictionary "/World/Vending_machine_349728c47f7e4f28b8cad5d86a9a38c2_02" = {
+            }
+            dictionary "/World/Vending_machine_349728c47f7e4f28b8cad5d86a9a38c2_03" = {
+            }
+            dictionary "/World/Vending_machine_349728c47f7e4f28b8cad5d86a9a38c2_04" = {
+            }
+            dictionary "/World/Vending_machine_349728c47f7e4f28b8cad5d86a9a38c2_05" = {
+            }
+            dictionary "/World/Wheelchair_11774a25e4bd407c811a208a06c04290" = {
+            }
+            dictionary "/World/Wheelchair_379b5009f94b4996b5d14d5e287283c7" = {
+            }
+            dictionary "/World/Wheelchair_3edbd8ffbb34480ca4876aa5b9e6f0ca" = {
+            }
+            dictionary "/World/Wheelchair_e193b47b584e4b978d71f7b68178e61c" = {
+            }
+            dictionary "/World/Wheelchair_f0e327c8b90c4c66a4cc5326e848b743" = {
+            }
+            dictionary "/World/White_Ash" = {
+            }
+            dictionary "/World/_000064" = {
+            }
+            dictionary "/World/_04ada77758749819a35ec399e60aab8" = {
+            }
+            dictionary "/World/_050d1bf5614423ab6e7107c2bd124d9" = {
+            }
+            dictionary "/World/_050d1bf5614423ab6e7107c2bd124d9_02" = {
+            }
+            dictionary "/World/_1818eaa4c1c402a82baf9031ebaa93a" = {
+            }
+            dictionary "/World/_18e74b714634570846babcdb0abdab7" = {
+            }
+            dictionary "/World/_18e74b714634570846babcdb0abdab7_01" = {
+            }
+            dictionary "/World/_1a5b64427984632bb44242da3813bb1" = {
+            }
+            dictionary "/World/_1b8c4a8c07e4f21af11d48c752db0c1" = {
+            }
+            dictionary "/World/_1dc75e5705349d78781c0ede619d76a" = {
+            }
+            dictionary "/World/_203b8882cc940bc8198329a692f45b5" = {
+            }
+            dictionary "/World/_2156895d60947a79a0b1b91063a8175" = {
+            }
+            dictionary "/World/_252001476824fe6b4e64dfab76309da" = {
+            }
+            dictionary "/World/_252001476824fe6b4e64dfab76309da_01" = {
+            }
+            dictionary "/World/_252001476824fe6b4e64dfab76309da_02" = {
+            }
+            dictionary "/World/_252001476824fe6b4e64dfab76309da_03" = {
+            }
+            dictionary "/World/_252001476824fe6b4e64dfab76309da_04" = {
+            }
+            dictionary "/World/_252001476824fe6b4e64dfab76309da_05" = {
+            }
+            dictionary "/World/_252001476824fe6b4e64dfab76309da_06" = {
+            }
+            dictionary "/World/_252001476824fe6b4e64dfab76309da_07" = {
+            }
+            dictionary "/World/_252001476824fe6b4e64dfab76309da_08" = {
+            }
+            dictionary "/World/_310706a996044e7bc3d8dc29594e841" = {
+            }
+            dictionary "/World/_34942f51b8d4405a7370b56aa182e2f" = {
+            }
+            dictionary "/World/_37c78b3ef3545af82202c570567e446" = {
+            }
+            dictionary "/World/_3b428c2b5bc48a780077c3e07b3dabd" = {
+            }
+            dictionary "/World/_3d75eb4f1d34c919de8f20257688752" = {
+            }
+            dictionary "/World/_443433035054564801ca9098c7e6e9f" = {
+            }
+            dictionary "/World/_44d49afad63481691536b797283ed97" = {
+            }
+            dictionary "/World/_48eb1318b894165a6a77788dc866ed4" = {
+            }
+            dictionary "/World/_48eb1318b894165a6a77788dc866ed4_01" = {
+            }
+            dictionary "/World/_4ed0b11eb2b42789b2138c44c8d11f5" = {
+            }
+            dictionary "/World/_4fe03d792914d51b6c6250b393c44fd" = {
+            }
+            dictionary "/World/_4fe67ee5aeb435d8ecfdb5bb29b9847" = {
+            }
+            dictionary "/World/_4fe67ee5aeb435d8ecfdb5bb29b9847_01" = {
+            }
+            dictionary "/World/_4fe67ee5aeb435d8ecfdb5bb29b9847_05" = {
+            }
+            dictionary "/World/_57ec9c165614938b9d05741035b9ed6" = {
+            }
+            dictionary "/World/_580b0f678e242f697c7da960c7495e3" = {
+            }
+            dictionary "/World/_58d45e79a9b449fbff24ddb7b36446d" = {
+            }
+            dictionary "/World/_5975788a81f44cbbdd227f794fa26c2" = {
+            }
+            dictionary "/World/_6b96942aaab4fec9729efc556522c05" = {
+            }
+            dictionary "/World/_6b96942aaab4fec9729efc556522c05_01" = {
+            }
+            dictionary "/World/_6b96942aaab4fec9729efc556522c05_02" = {
+            }
+            dictionary "/World/_6b96942aaab4fec9729efc556522c05_03" = {
+            }
+            dictionary "/World/_6ec7be22f584fe2b58fa330d4b24362" = {
+            }
+            dictionary "/World/_72b15c392ed48b480562b72a660fadd" = {
+            }
+            dictionary "/World/_72b15c392ed48b480562b72a660fadd_01" = {
+            }
+            dictionary "/World/_7579351f098421b8f1fe34bf45cd852" = {
+            }
+            dictionary "/World/_7ead63530db470594a4c02917b1d567" = {
+            }
+            dictionary "/World/_84d70cc473540749206cc7d8f9917b8" = {
+            }
+            dictionary "/World/_8d4c1b35f82404e9f6b50e970baadb9" = {
+            }
+            dictionary "/World/_8ddbc84692d4725ab513ecd65105d80" = {
+            }
+            dictionary "/World/_8ddbc84692d4725ab513ecd65105d80_01" = {
+            }
+            dictionary "/World/_92ea9be27ed40c2886349722f07584d" = {
+            }
+            dictionary "/World/_93109f402c54816ae6b865e077fea6c" = {
+            }
+            dictionary "/World/_93ad9e6993e4b87bfa7dd75bdf3d226" = {
+            }
+            dictionary "/World/_966a60ecb56401caa55be8de0281172" = {
+            }
+            dictionary "/World/_9987008a68245ac89e2bc12c64c4216" = {
+            }
+            dictionary "/World/_9987008a68245ac89e2bc12c64c4216_01" = {
+            }
+            dictionary "/World/_9b644ad4b6d4d4a92bb5f61766f669c" = {
+            }
+            dictionary "/World/_9b80d1b73df42a8916bd953017df6db" = {
+            }
+            dictionary "/World/_a1bd9fae7eb4d288ce9d0a41641c825" = {
+            }
+            dictionary "/World/_a2b279c723c4a8a848a816430027bed" = {
+            }
+            dictionary "/World/_a4fb7b359d1400aadde64a306c05b6a" = {
+            }
+            dictionary "/World/_aa481727ca54c59834a4f311b43e0cd" = {
+            }
+            dictionary "/World/_ab39c80de944a6cac9ef7a0e43314e6" = {
+            }
+            dictionary "/World/_afdcd0f0db8497c97f652b7c6f4689b" = {
+            }
+            dictionary "/World/_b0f8042ab424c2388d6883335304667" = {
+            }
+            dictionary "/World/_b0f8042ab424c2388d6883335304667_01" = {
+            }
+            dictionary "/World/_b0f8042ab424c2388d6883335304667_02" = {
+            }
+            dictionary "/World/_b33a764a7d8490aa36245e0309adbdb" = {
+            }
+            dictionary "/World/_b39329c896a4d5699761d798ba5ee46" = {
+            }
+            dictionary "/World/_c0092759dfe4182b952080ffd404071" = {
+            }
+            dictionary "/World/_c0fd2ba8ba64d7987f7607be22b8ec4" = {
+            }
+            dictionary "/World/_c39ac7b1d424d8c8ac3acb8338173e2" = {
+            }
+            dictionary "/World/_c512c0e2782442dbc9b4cd09dcf2cf4" = {
+            }
+            dictionary "/World/_c9f8cca0e464b7496e926adf8d24359" = {
+            }
+            dictionary "/World/_cae4ddd644b4a62b5c8846789939044" = {
+            }
+            dictionary "/World/_cbd4753ef484ae29b6254ccac59c800" = {
+            }
+            dictionary "/World/_cd8a3d7b3e64007a61e6a433f2085d4" = {
+            }
+            dictionary "/World/_cd8a3d7b3e64007a61e6a433f2085d4_01" = {
+            }
+            dictionary "/World/_cd8a3d7b3e64007a61e6a433f2085d4_02" = {
+            }
+            dictionary "/World/_ce08fcd024545bca4ed4c7e42e7ec49" = {
+            }
+            dictionary "/World/_cef40a493074367abf2adea0d56450b" = {
+            }
+            dictionary "/World/_cef40a493074367abf2adea0d56450b_01" = {
+            }
+            dictionary "/World/_cf0c4577d204b9996569452611efba9" = {
+            }
+            dictionary "/World/_cf0ce01581047a9a9e34a99038318c5" = {
+            }
+            dictionary "/World/_d3a17be58b9412e84f9edcd5f8e9d51" = {
+            }
+            dictionary "/World/_d3afb2a9be24d61b41429e09d8a6ec0" = {
+            }
+            dictionary "/World/_d928b4f665e4803adec4e80cec70ac1" = {
+            }
+            dictionary "/World/_daa138ecee848439f361aeb7156be2b" = {
+            }
+            dictionary "/World/_dc0d4f9ef8442cfb8f27b4153179f3e" = {
+            }
+            dictionary "/World/_dc0d4f9ef8442cfb8f27b4153179f3e_01" = {
+            }
+            dictionary "/World/_dc0d4f9ef8442cfb8f27b4153179f3e_02" = {
+            }
+            dictionary "/World/_dc0d4f9ef8442cfb8f27b4153179f3e_03" = {
+            }
+            dictionary "/World/_dc0d4f9ef8442cfb8f27b4153179f3e_04" = {
+            }
+            dictionary "/World/_dc0d4f9ef8442cfb8f27b4153179f3e_05" = {
+            }
+            dictionary "/World/_dcd7af654c14cbc8aaa6253e3a8deba" = {
+            }
+            dictionary "/World/_ddfb394990b451ca4a3898136b3f081" = {
+            }
+            dictionary "/World/_e1b96e093874806874eb9e203c9794c" = {
+            }
+            dictionary "/World/_e1ddf3ac8624ce186fb06756931bec6" = {
+            }
+            dictionary "/World/_e1ddf3ac8624ce186fb06756931bec6_01" = {
+            }
+            dictionary "/World/_e51037958b64727a4679ac806e56d86" = {
+            }
+            dictionary "/World/_e531f07aa464a2b9ddd48fef6c370d8" = {
+            }
+            dictionary "/World/_e531f07aa464a2b9ddd48fef6c370d8_01" = {
+            }
+            dictionary "/World/_e8c66f89f45465f904f6422acc2aab1" = {
+            }
+            dictionary "/World/_eb432f61bd742b39d00fa4bd2843533" = {
+            }
+            dictionary "/World/_ee16527955e48fd9c5c8fdeceb19667" = {
+            }
+            dictionary "/World/_ee2bc87756d4bf0932d83ab860ddb8f" = {
+            }
+            dictionary "/World/_f13cf52e13948a6aa1fa5464aeedf47" = {
+            }
+            dictionary "/World/_f2f53ce1fde4cf7964f5a635d31b0c8" = {
+            }
+            dictionary "/World/_f345e4b1f0d4cac9c65cd2731b9a130" = {
+            }
+            dictionary "/World/_f69f8a13119421fbe0f22d5977ba4d1" = {
+            }
+            dictionary "/World/_fb82988dfd0495aa3b4b62cb377bbfb" = {
+            }
+            dictionary "/World/_fbda1eb0943418fbb1b39153701c76a" = {
+            }
+            dictionary "/World/_fc91c47c6b04717bb4400c247de573e" = {
+            }
+            dictionary "/World/_fd6f7dc02d8413da9af8195cf5f8239" = {
+            }
+            dictionary "/World/_fdf859c40a744508a34b1a3de925c71" = {
+            }
+            dictionary "/World/_ff7bc4ea9674097b7dc763ffbe6dad7" = {
+            }
+            dictionary "/World/a07c12c91f73403690f31d7af44d2e25" = {
+            }
+            dictionary "/World/a4c57cc4d44f45a999e48d980a099aaf" = {
+            }
+            dictionary "/World/a5500bc2dd1a46999f512f0314ab7722" = {
+            }
+            dictionary "/World/a869c645c3504e93a8b949f647e29970" = {
+            }
+            dictionary "/World/a8f918d44f9e453da5d4366f4c32d1a0" = {
+            }
+            dictionary "/World/aaron_walking2_usd" = {
+            }
+            dictionary "/World/ab53faf1c0bb4313bd816bb1997cd27c" = {
+            }
+            dictionary "/World/ace3194d157447548dbdb87d14122b18" = {
+            }
+            dictionary "/World/aef08227f46748059c6e954fd4715336" = {
+            }
+            dictionary "/World/b43c4f717e904d938dcacfe58c345631" = {
+            }
+            dictionary "/World/b6541ae86a1b45c38ab70dd5ce738ee4" = {
+            }
+            dictionary "/World/b75bebfe0cbd4fe19278618ec038a746" = {
+            }
+            dictionary "/World/b89c7232a2cf4de58a2e179904191db3" = {
+            }
+            dictionary "/World/b93ef7b610644afc80a72d54c9228072" = {
+            }
+            dictionary "/World/b9e3066a446a497a9072ae9be12e920a" = {
+            }
+            dictionary "/World/basketball_2fd6f7dc02d8413da9af8195cf5f8239" = {
+            }
+            dictionary "/World/bbed1d3fdae3493b8f1872c9a9e7e8d4" = {
+            }
+            dictionary "/World/bbed1d3fdae3493b8f1872c9a9e7e8d4_01" = {
+            }
+            dictionary "/World/befa6c0d4e5d4ccb92aa8b64433656e8" = {
+            }
+            dictionary "/World/bench_01a5b64427984632bb44242da3813bb1" = {
+            }
+            dictionary "/World/bench_0b39329c896a4d5699761d798ba5ee46" = {
+            }
+            dictionary "/World/bench_0c0fd2ba8ba64d7987f7607be22b8ec4" = {
+            }
+            dictionary "/World/bench_0fc91c47c6b04717bb4400c247de573e" = {
+            }
+            dictionary "/World/bench_1c0092759dfe4182b952080ffd404071" = {
+            }
+            dictionary "/World/bench_1ce08fcd024545bca4ed4c7e42e7ec49" = {
+            }
+            dictionary "/World/bench_2ee2bc87756d4bf0932d83ab860ddb8f" = {
+            }
+            dictionary "/World/bench_c18b73277d924fdbbee0cf28e6d9565a" = {
+            }
+            dictionary "/World/bench_d03d0eddd62b49e39b6916825fe2cc4a" = {
+            }
+            dictionary "/World/bench_e6c321d47483484d9828d8ce058cdae1" = {
+            }
+            dictionary "/World/bench_fb3dcdc78bd643bd9f49a32ae3564e54" = {
+            }
+            dictionary "/World/bicycle_1443433035054564801ca9098c7e6e9f" = {
+            }
+            dictionary "/World/bicycle_21b8c4a8c07e4f21af11d48c752db0c1" = {
+            }
+            dictionary "/World/bicycle_29b644ad4b6d4d4a92bb5f61766f669c" = {
+            }
+            dictionary "/World/bicycle_2fb82988dfd0495aa3b4b62cb377bbfb" = {
+            }
+            dictionary "/World/bicycle_67579351f098421b8f1fe34bf45cd852" = {
+            }
+            dictionary "/World/bicycle_9b33a764a7d8490aa36245e0309adbdb" = {
+            }
+            dictionary "/World/bicycle_a4c57cc4d44f45a999e48d980a099aaf" = {
+            }
+            dictionary "/World/bicycle_a869c645c3504e93a8b949f647e29970" = {
+            }
+            dictionary "/World/bicycle_b43c4f717e904d938dcacfe58c345631" = {
+            }
+            dictionary "/World/bicycle_b75bebfe0cbd4fe19278618ec038a746" = {
+            }
+            dictionary "/World/bicycle_b9e3066a446a497a9072ae9be12e920a" = {
+            }
+            dictionary "/World/brandon1" = {
+            }
+            dictionary "/World/brandon1_01" = {
+            }
+            dictionary "/World/building_0c9f8cca0e464b7496e926adf8d24359" = {
+            }
+            dictionary "/World/building_0d928b4f665e4803adec4e80cec70ac1" = {
+            }
+            dictionary "/World/building_0daa138ecee848439f361aeb7156be2b" = {
+            }
+            dictionary "/World/building_0ddfb394990b451ca4a3898136b3f081" = {
+            }
+            dictionary "/World/building_0f345e4b1f0d4cac9c65cd2731b9a130" = {
+            }
+            dictionary "/World/building_0ff7bc4ea9674097b7dc763ffbe6dad7" = {
+            }
+            dictionary "/World/building_15975788a81f44cbbdd227f794fa26c2" = {
+            }
+            dictionary "/World/building_184d70cc473540749206cc7d8f9917b8" = {
+            }
+            dictionary "/World/building_1aa481727ca54c59834a4f311b43e0cd" = {
+            }
+            dictionary "/World/building_1d3afb2a9be24d61b41429e09d8a6ec0" = {
+            }
+            dictionary "/World/building_1e1b96e093874806874eb9e203c9794c" = {
+            }
+            dictionary "/World/building_1eb432f61bd742b39d00fa4bd2843533" = {
+            }
+            dictionary "/World/building_1f2f53ce1fde4cf7964f5a635d31b0c8" = {
+            }
+            dictionary "/World/building_26ec7be22f584fe2b58fa330d4b24362" = {
+            }
+            dictionary "/World/building_2cbd4753ef484ae29b6254ccac59c800" = {
+            }
+            dictionary "/World/building_2e8c66f89f45465f904f6422acc2aab1" = {
+            }
+            dictionary "/World/building_3e51037958b64727a4679ac806e56d86" = {
+            }
+            dictionary "/World/building_4c39ac7b1d424d8c8ac3acb8338173e2" = {
+            }
+            dictionary "/World/building_54ed0b11eb2b42789b2138c44c8d11f5" = {
+            }
+            dictionary "/World/building_6ab39c80de944a6cac9ef7a0e43314e6" = {
+            }
+            dictionary "/World/building_6dcd7af654c14cbc8aaa6253e3a8deba" = {
+            }
+            dictionary "/World/building_7cf0c4577d204b9996569452611efba9" = {
+            }
+            dictionary "/World/building_8310706a996044e7bc3d8dc29594e841" = {
+            }
+            dictionary "/World/building_a07c12c91f73403690f31d7af44d2e25" = {
+            }
+            dictionary "/World/building_a8f918d44f9e453da5d4366f4c32d1a0" = {
+            }
+            dictionary "/World/building_ace3194d157447548dbdb87d14122b18" = {
+            }
+            dictionary "/World/building_c76ac44df995482185077da81939b306" = {
+            }
+            dictionary "/World/building_d8593d2bd7044e5f86725593eae36262" = {
+            }
+            dictionary "/World/building_e83ab0846bda4b5b85a4b1fbb576f00a" = {
+            }
+            dictionary "/World/bus_057ec9c165614938b9d05741035b9ed6" = {
+            }
+            dictionary "/World/bus_08d4c1b35f82404e9f6b50e970baadb9" = {
+            }
+            dictionary "/World/bus_0f13cf52e13948a6aa1fa5464aeedf47" = {
+            }
+            dictionary "/World/bus_14fe03d792914d51b6c6250b393c44fd" = {
+            }
+            dictionary "/World/bus_3c512c0e2782442dbc9b4cd09dcf2cf4" = {
+            }
+            dictionary "/World/bus_4cae4ddd644b4a62b5c8846789939044" = {
+            }
+            dictionary "/World/bus_7a1bd9fae7eb4d288ce9d0a41641c825" = {
+            }
+            dictionary "/World/bus_shelter_2e70b93124bf4d0fa6dde30bce7eae91" = {
+            }
+            dictionary "/World/bus_shelter_367bdb5ca8c745978410c6e3ffd9b910" = {
+            }
+            dictionary "/World/bus_shelter_ccf5a5e803d041c4b8dde747cbfea088" = {
+            }
+            dictionary "/World/bus_shelter_e79f70d2e8494f55a1982bb75ab507e4" = {
+            }
+            dictionary "/World/bus_shelter_ffcf2f95eb1f4005a6e7555c2b6739c3" = {
+            }
+            dictionary "/World/bus_station_001e4438fc2742ad81356aae14c94d4a" = {
+            }
+            dictionary "/World/c18b73277d924fdbbee0cf28e6d9565a" = {
+            }
+            dictionary "/World/c76ac44df995482185077da81939b306" = {
+            }
+            dictionary "/World/caa43dbcbb3b4087b3c1c9a60560f33a" = {
+            }
+            dictionary "/World/caa43dbcbb3b4087b3c1c9a60560f33a_01" = {
+            }
+            dictionary "/World/caa43dbcbb3b4087b3c1c9a60560f33a_02" = {
+            }
+            dictionary "/World/car_af108d4773df4722a62420f65dd5b8fe" = {
+            }
+            dictionary "/World/cirrus_sky" = {
+            }
+            dictionary "/World/cloudy_sky" = {
+            }
+            dictionary "/World/d03d0eddd62b49e39b6916825fe2cc4a" = {
+            }
+            dictionary "/World/d3053aa3a1534788ad69e63eb33113b4" = {
+            }
+            dictionary "/World/d3053aa3a1534788ad69e63eb33113b4_01" = {
+            }
+            dictionary "/World/d8593d2bd7044e5f86725593eae36262" = {
+            }
+            dictionary "/World/db8d4d85b520400c9a5a05b207ee0674" = {
+            }
+            dictionary "/World/db8d4d85b520400c9a5a05b207ee0674_01" = {
+            }
+            dictionary "/World/dd99bc7dca564b5cb6ccc717c89a4b9d" = {
+            }
+            dictionary "/World/dog_1459b443cf6b4d5499387bc76942a1d9" = {
+            }
+            dictionary "/World/dog_166469433a8948c386d127c6cf374513" = {
+            }
+            dictionary "/World/dog_166469433a8948c386d127c6cf374513_01" = {
+            }
+            dictionary "/World/e6c321d47483484d9828d8ce058cdae1" = {
+            }
+            dictionary "/World/e83ab0846bda4b5b85a4b1fbb576f00a" = {
+            }
+            dictionary "/World/eScooter002" = {
+            }
+            dictionary "/World/eScooter_001_002_4K" = {
+            }
+            dictionary "/World/electric_cars_1f113d1a16a246d59b96935a60fb9bef" = {
+            }
+            dictionary "/World/electric_cars_5a87daef2ee3489dba8b173290029513" = {
+            }
+            dictionary "/World/electric_cars_5ef9b845aaf44203b6d04e2c677e444f" = {
+            }
+            dictionary "/World/electric_cars_bcecd9bf5ffe43d7bac744332fc12d82" = {
+            }
+            dictionary "/World/electric_wheel_chair" = {
+            }
+            dictionary "/World/electric_wheel_chair_01" = {
+            }
+            dictionary "/World/electric_wheel_chair_02" = {
+            }
+            dictionary "/World/elena1" = {
+            }
+            dictionary "/World/elena1_01" = {
+            }
+            dictionary "/World/elena1_02" = {
+            }
+            dictionary "/World/excavator_2137d93b5a804161bc65b44d583aa68e" = {
+            }
+            dictionary "/World/excavator_99325395edd44438b36ad04cb308a3a0" = {
+            }
+            dictionary "/World/f0004e373fb346cc81b5a35a22bd4986" = {
+            }
+            dictionary "/World/f4abd53daf0e4684b8687dfbbf4dc040" = {
+            }
+            dictionary "/World/f4abd53daf0e4684b8687dfbbf4dc040_01" = {
+            }
+            dictionary "/World/fa214670a7a64bd280c91f38d342c3bc" = {
+            }
+            dictionary "/World/fb3dcdc78bd643bd9f49a32ae3564e54" = {
+            }
+            dictionary "/World/fd71d31486f6450aa8813d03d7639a37" = {
+            }
+            dictionary "/World/fd71d31486f6450aa8813d03d7639a37_01" = {
+            }
+            dictionary "/World/ffa25a36a63c4181b734ce55a2df120c" = {
+            }
+            dictionary "/World/ffe462ecf97e469da518ac60aa954815" = {
+            }
+            dictionary "/World/fire_hydrant_1d74e6c3d0a1417fa0b45ee8baf032ae" = {
+            }
+            dictionary "/World/fire_hydrant_91acc6e821a74ed3a3c0ae72643958a5" = {
+            }
+            dictionary "/World/garbage_bag_06b6e2b916584faab430bd03c0c19499" = {
+            }
+            dictionary "/World/garbage_bag_51c797ff95c44da28b2d072bcc79befd" = {
+            }
+            dictionary "/World/garbage_bag_6f1f7bc45af74ec08f5e0d07ad9a0eb6" = {
+            }
+            dictionary "/World/garbage_bag_9ef36ddf03bb4db99bc32a369cc2c871" = {
+            }
+            dictionary "/World/hatchback2" = {
+            }
+            dictionary "/World/hatchback2_01" = {
+            }
+            dictionary "/World/hatchback2_02" = {
+            }
+            dictionary "/World/hatchback2_03" = {
+            }
+            dictionary "/World/hatchback2_04" = {
+            }
+            dictionary "/World/henry1" = {
+            }
+            dictionary "/World/henry1_01" = {
+            }
+            dictionary "/World/high1" = {
+            }
+            dictionary "/World/high10" = {
+            }
+            dictionary "/World/high10_01" = {
+            }
+            dictionary "/World/high10_02" = {
+            }
+            dictionary "/World/high11" = {
+            }
+            dictionary "/World/high11_01" = {
+            }
+            dictionary "/World/high11_02" = {
+            }
+            dictionary "/World/high11_03" = {
+            }
+            dictionary "/World/high12" = {
+            }
+            dictionary "/World/high13" = {
+            }
+            dictionary "/World/high14" = {
+            }
+            dictionary "/World/high14_01" = {
+            }
+            dictionary "/World/high14_02" = {
+            }
+            dictionary "/World/high15" = {
+            }
+            dictionary "/World/high15_01" = {
+            }
+            dictionary "/World/high1_01" = {
+            }
+            dictionary "/World/high2" = {
+            }
+            dictionary "/World/high2_01" = {
+            }
+            dictionary "/World/high2_02" = {
+            }
+            dictionary "/World/high2_03" = {
+            }
+            dictionary "/World/high3" = {
+            }
+            dictionary "/World/high4" = {
+            }
+            dictionary "/World/high4_01" = {
+            }
+            dictionary "/World/high4_02" = {
+            }
+            dictionary "/World/high4_03" = {
+            }
+            dictionary "/World/high4_04" = {
+            }
+            dictionary "/World/high4_05" = {
+            }
+            dictionary "/World/high4_06" = {
+            }
+            dictionary "/World/high5" = {
+            }
+            dictionary "/World/high6" = {
+            }
+            dictionary "/World/high6_01" = {
+            }
+            dictionary "/World/high7" = {
+            }
+            dictionary "/World/high7_01" = {
+            }
+            dictionary "/World/high7_02" = {
+            }
+            dictionary "/World/high8" = {
+            }
+            dictionary "/World/high9" = {
+            }
+            dictionary "/World/high9_01" = {
+            }
+            dictionary "/World/high9_02" = {
+            }
+            dictionary "/World/high9_03" = {
+            }
+            dictionary "/World/high9_04" = {
+            }
+            dictionary "/World/high9_05" = {
+            }
+            dictionary "/World/japanese_park_stairs_vf0ldelqx_raw" = {
+            }
+            dictionary "/World/jersey_barrier_1ca049b5951542f094ef409f74534ae3" = {
+            }
+            dictionary "/World/jersey_barrier_2a35a01539474606afeb6c678812f153" = {
+            }
+            dictionary "/World/jersey_barrier_44ca683ca25d46bb8a17584d1528101a" = {
+            }
+            dictionary "/World/jersey_barrier_8b630eb9f27d4a2b9f1d1629b552b7d3" = {
+            }
+            dictionary "/World/jersey_barrier_98eb203934b34104b8674c08d60a70f3" = {
+            }
+            dictionary "/World/jersey_barrier_9b2904585b5f4276982553f45d74c173" = {
+            }
+            dictionary "/World/kyle1" = {
+            }
+            dictionary "/World/kyle1_01" = {
+            }
+            dictionary "/World/kyle1_02" = {
+            }
+            dictionary "/World/laotai1" = {
+            }
+            dictionary "/World/laotai3" = {
+            }
+            dictionary "/World/large_stairs_stairway_staircase_in_city_park" = {
+            }
+            dictionary "/World/liz1" = {
+            }
+            dictionary "/World/luxury" = {
+            }
+            dictionary "/World/luxury_01" = {
+            }
+            dictionary "/World/luxury_02" = {
+            }
+            dictionary "/World/luxury_03" = {
+            }
+            dictionary "/World/luxury_04" = {
+            }
+            dictionary "/World/luxury_05" = {
+            }
+            dictionary "/World/mason1" = {
+            }
+            dictionary "/World/mason1_01" = {
+            }
+            dictionary "/World/maya1" = {
+            }
+            dictionary "/World/minivan" = {
+            }
+            dictionary "/World/minivan_01" = {
+            }
+            dictionary "/World/minivan_02" = {
+            }
+            dictionary "/World/minivan_03" = {
+            }
+            dictionary "/World/minivan_04" = {
+            }
+            dictionary "/World/minivan_05" = {
+            }
+            dictionary "/World/musclecar" = {
+            }
+            dictionary "/World/musclecar_01" = {
+            }
+            dictionary "/World/musclecar_02" = {
+            }
+            dictionary "/World/musclecar_03" = {
+            }
+            dictionary "/World/musclecar_04" = {
+            }
+            dictionary "/World/nFOjlm58uEM7G6vgivxE6SMebFx" = {
+            }
+            dictionary "/World/otto1" = {
+            }
+            dictionary "/World/picknick_table_1aed78238953401b8d8d2ad434defaa1" = {
+            }
+            dictionary "/World/picknick_table_3ec42a00c7e3437ea62c7ef7ae1a6fc9" = {
+            }
+            dictionary "/World/picknick_table_7193b868ef684578afd230a59ef9be8f" = {
+            }
+            dictionary "/World/picknick_table_cffa05e09177475ba40236d3e0a24796" = {
+            }
+            dictionary "/World/picknick_table_e88b5288aa4942739da8aa9af6c7778d" = {
+            }
+            dictionary "/World/pickup" = {
+            }
+            dictionary "/World/pickup_01" = {
+            }
+            dictionary "/World/pickup_02" = {
+            }
+            dictionary "/World/pickup_03" = {
+            }
+            dictionary "/World/police_car_0f116808d3194ca79255a0563eccf939" = {
+            }
+            dictionary "/World/postbox_00c86bfee3e844b8bc2477d540d1bc77" = {
+            }
+            dictionary "/World/postbox_1d0fe843aee943119c839f747acc7434" = {
+            }
+            dictionary "/World/postbox_4a0b5d0473234d68b1cd94445c6b436e" = {
+            }
+            dictionary "/World/postbox_65b4e7bc704748c8a629a13d19f8e09a" = {
+            }
+            dictionary "/World/postbox_6bd52dd3c61744878efc51aca61c66ae" = {
+            }
+            dictionary "/World/potted_plant_03de314c913c433ab4edf16c8345b528" = {
+            }
+            dictionary "/World/potted_plant_0e2f0ce141c040a1b716993709ce4d32" = {
+            }
+            dictionary "/World/potted_plant_3bb759502c374ccb92e2d2286491b01a" = {
+            }
+            dictionary "/World/potted_plant_fd09d5968b4e4b6eb6949b259714caf0" = {
+            }
+            dictionary "/World/ryo1" = {
+            }
+            dictionary "/World/ryo1_01" = {
+            }
+            dictionary "/World/ryo1_02" = {
+            }
+            dictionary "/World/sam1" = {
+            }
+            dictionary "/World/sam1_01" = {
+            }
+            dictionary "/World/scooter_0c8d3c0ab554452eb4f061a4988cbdd4" = {
+            }
+            dictionary "/World/scooter_1da7c2f38534415eab9917cee887f8b7" = {
+            }
+            dictionary "/World/scooter_1dd9473a4ccf428bbe4d3f0ef9fd2d0a" = {
+            }
+            dictionary "/World/scooter_2ccf203211754c048ae3812d6401bde9" = {
+            }
+            dictionary "/World/scooter_2d677e5c0469456f9303111638f1a8d0" = {
+            }
+            dictionary "/World/scooter_5b501ed444834140a6c335c7af17d6cc" = {
+            }
+            dictionary "/World/scooter_5e9b5072b2224ba982366490ad5f31d9" = {
+            }
+            dictionary "/World/scooter_7ca014ea716c4439bbc504ecdcd33629" = {
+            }
+            dictionary "/World/scooter_7f658ba5c8e045d08969753abc88b903" = {
+            }
+            dictionary "/World/scooter_8f3682ae470a44a1b05ea9c216ef8027" = {
+            }
+            dictionary "/World/sedan1" = {
+            }
+            dictionary "/World/sedan1_01" = {
+            }
+            dictionary "/World/sedan2" = {
+            }
+            dictionary "/World/sedan2_01" = {
+            }
+            dictionary "/World/sedan2_02" = {
+            }
+            dictionary "/World/sedan2_03" = {
+            }
+            dictionary "/World/sedan2_04" = {
+            }
+            dictionary "/World/sedan2_05" = {
+            }
+            dictionary "/World/sedan_000b76f2b03e44e8ab44e1a1614be0f4" = {
+            }
+            dictionary "/World/sedan_0b2cf39c664043ccbdb5fa0261ae5644" = {
+            }
+            dictionary "/World/sedan_20da1947e6fe4d86a4bc37ab2ebcb92a" = {
+            }
+            dictionary "/World/sedan_300e85f5786f48b3abd5f8ab3851c3a1" = {
+            }
+            dictionary "/World/sedan_34d6c2c308d24d6c849b1ce604dba409" = {
+            }
+            dictionary "/World/sedan_57ea22641c9544d49c186421c3a95bb4" = {
+            }
+            dictionary "/World/sedan_67c84e4d30ae42fda22c0a0c7526df26" = {
+            }
+            dictionary "/World/sedan_70b3b57b3d764d3da3aeeaa9763ac55d" = {
+            }
+            dictionary "/World/sedan_72f36689982a4066b4382a7c2b5ecaa4" = {
+            }
+            dictionary "/World/sedan_83bcb308c4434646946b7ed08c154f3c" = {
+            }
+            dictionary "/World/skateboardMan1_fbx" = {
+            }
+            dictionary "/World/slope" = {
+                string write_layer = "metrics:UnitsAdjust-77f44ef75ec560230c00767bcd28cc37.metricsAssembler"
+            }
+            dictionary "/World/sofa_0bb3831710664739a6468dab45a8bd48" = {
+            }
+            dictionary "/World/sofa_1a18d58abae64596817e63b6ddbbaaa9" = {
+            }
+            dictionary "/World/sofa_1a6e3219642d4247bec0104d211a56cb" = {
+            }
+            dictionary "/World/sportSedan" = {
+            }
+            dictionary "/World/sportSedan_01" = {
+            }
+            dictionary "/World/sportSedan_02" = {
+            }
+            dictionary "/World/sportSedan_03" = {
+            }
+            dictionary "/World/sportSedan_04" = {
+            }
+            dictionary "/World/sportSedan_05" = {
+            }
+            dictionary "/World/sports_car_0a12d924a47649a3a28acbfc18c3c33c" = {
+            }
+            dictionary "/World/sports_car_0e88b8f4ea4341dd9d3e0ef52a56317d" = {
+            }
+            dictionary "/World/sports_car_1d10481ff96246d4b67242bddd394d43" = {
+            }
+            dictionary "/World/sports_car_1fca4f11077f446bb44ba9c0b4957cc5" = {
+            }
+            dictionary "/World/sports_car_3f415397029e4633a8f2c0fc583d7c6b" = {
+            }
+            dictionary "/World/stairs_street" = {
+            }
+            dictionary "/World/stationWagon" = {
+            }
+            dictionary "/World/stationWagon_01" = {
+            }
+            dictionary "/World/stationWagon_02" = {
+            }
+            dictionary "/World/stationWagon_03" = {
+            }
+            dictionary "/World/stationWagon_04" = {
+            }
+            dictionary "/World/stationWagon_05" = {
+            }
+            dictionary "/World/stationWagon_06" = {
+            }
+            dictionary "/World/stationWagon_07" = {
+            }
+            dictionary "/World/street_cabinet_015450eca475482c98c4ef0a10dde714" = {
+            }
+            dictionary "/World/street_cabinet_2d7b31aeab5f4b90991e137dd3786fad" = {
+            }
+            dictionary "/World/street_cabinet_386c6c83e92b41729064f130e98825db" = {
+            }
+            dictionary "/World/street_cabinet_9d2ea89cb70347aeb7d05216afeb36c4" = {
+            }
+            dictionary "/World/street_cabinet_c06d5b6fb0944d6db639c48a43adb1b6" = {
+            }
+            dictionary "/World/street_cabinet_cd13126db59f442ca6abd73d01746945" = {
+            }
+            dictionary "/World/suv_014d21f3b726425298b1a7a70a92b5a4" = {
+            }
+            dictionary "/World/suv_0ca0354c7b2a41bbb84c835ff046e8e5" = {
+            }
+            dictionary "/World/suv_10f799e0228d4720837b10746fb7669b" = {
+            }
+            dictionary "/World/suv_1a2a52b16cad4e618af347461817895c" = {
+            }
+            dictionary "/World/suv_26f042fcf1594890a529bfb41f0fae0d" = {
+            }
+            dictionary "/World/suv_3d9701bc2610466198f2cea996bd0fdc" = {
+            }
+            dictionary "/World/suv_3fdd9619be2c4e7b809888d08cbdab88" = {
+            }
+            dictionary "/World/suv_5cd3ea8eb94c4f5597cc086b2df40e58" = {
+            }
+            dictionary "/World/suv_6fa6ea819b6144bfa3fe03c7dccf1e54" = {
+            }
+            dictionary "/World/suv_7e874c1e6d474777bd4562d187d93aa9" = {
+            }
+            dictionary "/World/suv_9b211d525797457e988c903f67d0b753" = {
+            }
+            dictionary "/World/traffic_cone_02624aa096f54ae8b6833f90c160bea9" = {
+            }
+            dictionary "/World/traffic_cone_0c7e9bb9cc2b40f9ac99ea1acecc397b" = {
+            }
+            dictionary "/World/traffic_cone_1d166425316544a8a8c449797c44183c" = {
+            }
+            dictionary "/World/traffic_cone_1dbe9e6bbde94b2aa2e78d7258378ae5" = {
+            }
+            dictionary "/World/traffic_cone_3d1845c62a6e415498e8097520d8b3c3" = {
+            }
+            dictionary "/World/traffic_cone_3e533ef77e974bb0a614b1506b1ea02c" = {
+            }
+            dictionary "/World/traffic_cone_4b6cd6748ccb4cfd8d8c59cac0959757" = {
+            }
+            dictionary "/World/traffic_cone_4b8adf3292e1437387fdb5b90848642a" = {
+            }
+            dictionary "/World/traffic_cone_584a486f880144f6a0485b5863fed885" = {
+            }
+            dictionary "/World/traffic_cone_5f3e10bcd4a540779881e012789c155d" = {
+            }
+            dictionary "/World/traffic_cone_825bffee6cdd4cc08915d520a570b4b1" = {
+            }
+            dictionary "/World/traffic_cone_ffe84f53388043ba8d4eb211457ca432" = {
+            }
+            dictionary "/World/traffic_light_477c336845b94b8a82b486735f748b34" = {
+            }
+            dictionary "/World/trash_bin_0a97a6e5c2894bfba2d347d333756b0e" = {
+            }
+            dictionary "/World/trash_bin_1ff167f84cc64aa0a9aa55ae4691f0d7" = {
+            }
+            dictionary "/World/trash_bin_2b359b9b474a421b9532dea5342bff25" = {
+            }
+            dictionary "/World/trash_bin_3dd189aba5534ed79fcfabae1b282595" = {
+            }
+            dictionary "/World/trash_bin_4f14b949e522401eadbd536904da5236" = {
+            }
+            dictionary "/World/trash_bin_6be8f9bde1bd4977b07c6440e4a5c51c" = {
+            }
+            dictionary "/World/trash_bin_9f78ea63f9794f87acb480309397b1cb" = {
+            }
+            dictionary "/World/tree_caf081828df84d7cbb07b4107991facc" = {
+            }
+            dictionary "/World/untitled" = {
+            }
+            dictionary "/World/untitled1" = {
+            }
+            dictionary "/World/vending_machine_3f9bb4ad017f4384b474f32e150430d9" = {
+            }
+            dictionary "/World/vending_machine_4bfb493631f84f8a9adc00bb69831000" = {
+            }
+            dictionary "/World/vending_machine_531afedc01564af6b0784dc013adf32f" = {
+            }
+            dictionary "/World/vending_machine_6e3ca2f0c38e4e0ebff27319e4289f82" = {
+            }
+            dictionary "/World/vending_machine_70f8f7b0d3aa4bd4b5d896f494eb1bb5" = {
+            }
+            dictionary "/World/vending_machine_9620354b35474df59cce9b726bf89433" = {
+            }
+            dictionary "/World/wheelchair_256ef6e691624a42a18a3946fa72a28c" = {
+            }
+            dictionary "/World/wheelchair_3edbd8ffbb34480ca4876aa5b9e6f0ca" = {
+            }
+            dictionary "/World/wheelchair_851385df23ca45f9ba8ece8f36c9b98a" = {
+            }
+            int version = 1
+        }
+        dictionary navmeshSettings = {
+            double agentHeight = 180
+            double agentRadius = 20
+            bool excludeRigidBodies = 1
+            int ver = 1
+            double voxelCeiling = 460
+        }
+        dictionary omni_layer = {
+            string authoring_layer = "./export_version.usd"
+            dictionary locked = {
+            }
+            dictionary muteness = {
+            }
+        }
+        int refinementOverrideImplVersion = 0
+        dictionary renderSettings = {
+            double "rtx:animationTime" = 0.5000000074505806
+            bool "rtx:animationTimeUseWallclock" = 1
+            bool "rtx:directLighting:sampledLighting:ris:meshLights" = 1
+            int "rtx:directLighting:sampledLighting:samplesPerPixel" = 8
+            int "rtx:domeLight:upperLowerStrategy" = 3
+            double "rtx:fog:fogColorIntensity" = 0
+            double "rtx:fog:fogHeightDensity" = 0.04999999888241291
+            double "rtx:fog:fogStartHeight" = -490000
+            int "rtx:indirectDiffuse:maxBounces" = 4
+            bool "rtx:material:translucencyAsOpacity" = 1
+            bool "rtx:pathtracing:adaptiveSampling:enabled" = 1
+            int "rtx:pathtracing:maxSpecularAndTransmissionBounces" = 8
+            int "rtx:pathtracing:multimatte:channelCount" = 3
+            bool "rtx:pathtracing:ptvol:enabled" = 1
+            bool "rtx:pathtracing:ris:meshLights" = 1
+            bool "rtx:post:backgroundZeroAlpha:enabled" = 1
+            bool "rtx:post:colorcorr:enabled" = 1
+            bool "rtx:post:colorgrad:enabled" = 1
+            int "rtx:post:dlss:execMode" = 2
+            bool "rtx:post:histogram:enabled" = 1
+            double "rtx:post:histogram:whiteScale" = 6.900000102818012
+            double "rtx:post:lensFlares:flareScale" = 112
+            bool "rtx:raytracing:fractionalCutoutOpacity" = 1
+            bool "rtx:raytracing:globalVolumetricEffects:enabled" = 1
+            double "rtx:raytracing:inscattering:atmosphereHeight" = -1530
+            double "rtx:raytracing:inscattering:densityMult" = 0.5999999865889549
+            double "rtx:raytracing:inscattering:maxDistance" = 42999.569580078125
+            double "rtx:raytracing:shadowBias" = 0
+            bool "rtx:raytracing:subsurface:enabled" = 1
+            double "rtx:reflections:maxRoughness" = 0.24999999441206455
+            int "rtx:translucency:maxRefractionBounces" = 4
+            bool "rtx:translucency:reflectAtAllBounce" = 1
+            bool "rtx:translucency:sampleRoughness" = 1
+        }
+        dictionary xrSettings = {
+            string "xrstage:customAnchor" = ""
+        }
+    }
+    defaultPrim = "World"
+    endTimeCode = 100
+    metersPerUnit = 1
+    startTimeCode = 0
+    subLayers = [
+        @../scenes/scene_03_residential_street_dual_sidewalks_clean/Collected_export_version/export_version.usd@
+    ]
+    timeCodesPerSecond = 60
+    upAxis = "Z"
+)
+
+over "World"
+{
+    over "building_d8593d2bd7044e5f86725593eae36262"
+    {
+        over "Betongv______gg001_Inne_0" (
+            active = false
+            delete apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxConvexHullCollisionAPI", "PhysicsRigidBodyAPI", "PhysxRigidBodyAPI"]
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysxRigidBodyAPI"]
+        )
+        {
+            bool physics:kinematicEnabled = 1
+            bool physics:rigidBodyEnabled = 1
+            bool physxRigidBody:disableGravity = 1
+            quatf xformOp:orient = (0.5, 0.5, -0.5, 0.5)
+            float3 xformOp:scale = (1, 1, 1)
+            double3 xformOp:translate = (-143482.24753540958, -280347.424997497, 468.3204295299113)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+        }
+    }
+}
+

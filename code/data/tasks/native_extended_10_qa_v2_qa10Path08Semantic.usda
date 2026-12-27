@@ -1,0 +1,39 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    upAxis = "Z"
+    subLayers = [@../worlds/scene_10_cbd_cross_intersection_diverse_obstacles.usda@]
+)
+
+def Xform "CraftBenchExtended"
+{
+    def Xform "JunctionBin" (
+        prepend references = </World/amenity_waste_management_amenity_trash_bin_8e3bb3f0858b42bbb636a47db9fc60f3>
+    )
+    {
+        matrix4d xformOp:transform:placement = ((-0.0021841212, -0.0137899985, 0.0000000000, 0.0000000000), (0.0137900040, -0.0021841221, -0.0000000052, 0.0000000000), (0.0000000051, -0.0000000008, 0.0139618982, 0.0000000000), (-703.5546163867, 635.9549535038, -0.1842163346, 1.0000000000))
+        uniform token[] xformOpOrder = ["xformOp:transform:placement"]
+    }
+    def Xform "CrossingCabinet" (
+        prepend references = @../worlds/scene_08_commercial_street_bike_lane_dual_sidewalks.usda@</World/amenity_facilities_amenity_street_cabinet_8d7774bce0c44e8c84fcbfc84d866e7c_01>
+    )
+    {
+        matrix4d xformOp:transform:placement = ((1.0000000000, 0.0000000000, 0.0000000000, 0.0000000000), (0.0000000000, 0.0000000000, 1.0000000000, 0.0000000000), (0.0000000000, -1.0000000000, 0.0000000000, 0.0000000000), (-690.7600000000, 493.7800000000, 0.8950000000, 1.0000000000))
+        uniform token[] xformOpOrder = ["xformOp:transform:placement"]
+    }
+    def Xform "CrossingHydrant" (
+        prepend references = @../worlds/scene_08_commercial_street_bike_lane_dual_sidewalks.usda@</World/amenity_emergency_amenity_fire_hydrant_3c6b9e478ddd454cae78b598a70bcaff_01>
+    )
+    {
+        matrix4d xformOp:transform:placement = ((-1.0000000000, 0.0000000000, 0.0000000000, 0.0000000000), (-0.0000000000, -0.0000000000, 1.0000000000, 0.0000000000), (0.0000000000, 1.0000000000, 0.0000000000, 0.0000000000), (-691.7640226143, 492.4048534586, 0.8950000298, 1.0000000000))
+        uniform token[] xformOpOrder = ["xformOp:transform:placement"]
+    }
+    def Xform "MaintenanceBasketCart" (
+        prepend references = @../worlds/scene_04_commercial_street_asymmetric_sidewalks_benches_bicycles.usda@</World/urban_object_misc_urban_objects_shopping_cart_5770a906c5004041b65604126e71b620>
+    )
+    {
+        matrix4d xformOp:transform:placement = ((0.7880106691, 0.6156615835, 0.0000000000, 0.0000000000), (-0.0000000000, 0.0000000000, 1.0000000000, 0.0000000000), (0.6156615835, -0.7880106691, 0.0000000000, 0.0000000000), (-694.7513564684, 494.1546677326, 0.8950000596, 1.0000000000))
+        uniform token[] xformOpOrder = ["xformOp:transform:placement"]
+    }
+}

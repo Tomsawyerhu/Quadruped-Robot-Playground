@@ -1,0 +1,23 @@
+{
+  "publisher": "Unitree Robotics",
+  "repository": "https://github.com/unitreerobotics/unitree_rl_lab",
+  "branch": "isaaclab3.0",
+  "commit": "746ccdfbd3ece0b5c0c9f4af103d6df28c343a1c",
+  "files": {
+    "exported/policy.onnx": {
+      "source": "https://raw.githubusercontent.com/unitreerobotics/unitree_rl_lab/746ccdfbd3ece0b5c0c9f4af103d6df28c343a1c/deploy/robots/go2/config/policy/velocity/v0/exported/policy.onnx",
+      "sha256": "a9f5720dda6b1c14421d80652e9316c4f7b92659518165601e32fc823c6e19fe",
+      "size_bytes": 11841
+    },
+    "exported/policy.onnx.data": {
+      "source": "https://raw.githubusercontent.com/unitreerobotics/unitree_rl_lab/746ccdfbd3ece0b5c0c9f4af103d6df28c343a1c/deploy/robots/go2/config/policy/velocity/v0/exported/policy.onnx.data",
+      "sha256": "391962ec6573d1a9a667ffe82146555c92f41c8e22960d4b0291b5eeb6e1dacf",
+      "size_bytes": 761344
+    },
+    "params/deploy.yaml": {
+      "source": "https://raw.githubusercontent.com/unitreerobotics/unitree_rl_lab/746ccdfbd3ece0b5c0c9f4af103d6df28c343a1c/deploy/robots/go2/config/policy/velocity/v0/params/deploy.yaml",
+      "sha256": "4564a81b9ab53899fdfcc005c16fb11953e82877084bd224a1e72f756b07aa2d",
+      "size_bytes": 1850
+    }
+  }
+}

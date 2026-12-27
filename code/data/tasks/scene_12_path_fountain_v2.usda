@@ -1,0 +1,110 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    upAxis = "Z"
+    subLayers = [@../worlds/scene_12_courtyard_plaza_central_fountain.usda@]
+)
+
+def Xform "CraftBenchTask"
+{
+
+    def Xform "BlueMarker"
+    {
+        double3 xformOp:translate = (-720.75, 491.35, 1.25500003)
+        double xformOp:rotateZ = 90.000000
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ"]
+
+        def Cylinder "OuterDisc"
+        {
+            double radius = 0.5
+            uniform token axis = "Z"
+            double height = 1
+            color3f[] primvars:displayColor = [(0.96, 0.97, 0.93)]
+            double3 xformOp:translate = (0, 0, 0.006)
+            double xformOp:rotateX = 0.000000
+            double3 xformOp:scale = (0.9, 0.9, 0.01)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateX", "xformOp:scale"]
+        }
+
+        def Cylinder "InnerDisc"
+        {
+            double radius = 0.5
+            uniform token axis = "Z"
+            double height = 1
+            color3f[] primvars:displayColor = [(0.023, 0.16, 0.81)]
+            double3 xformOp:translate = (0, 0, 0.013)
+            double xformOp:rotateX = 0.000000
+            double3 xformOp:scale = (0.8, 0.8, 0.006)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateX", "xformOp:scale"]
+        }
+
+        def Cube "Stem"
+        {
+            double size = 1
+            color3f[] primvars:displayColor = [(0.15, 0.19, 0.22)]
+            double3 xformOp:translate = (0, 0, 0.5)
+            double xformOp:rotateX = 0.000000
+            double3 xformOp:scale = (0.05, 0.05, 1)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateX", "xformOp:scale"]
+        }
+
+        def Cylinder "Base"
+        {
+            double radius = 0.5
+            uniform token axis = "Z"
+            double height = 1
+            color3f[] primvars:displayColor = [(0.15, 0.19, 0.22)]
+            double3 xformOp:translate = (0, 0, 0.025)
+            double xformOp:rotateX = 0.000000
+            double3 xformOp:scale = (0.22, 0.22, 0.05)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateX", "xformOp:scale"]
+        }
+
+        def Cube "Enamel"
+        {
+            double size = 1
+            color3f[] primvars:displayColor = [(0.023, 0.16, 0.81)]
+            double3 xformOp:translate = (0, 0, 1.04)
+            double xformOp:rotateX = 0.000000
+            double3 xformOp:scale = (0.045, 0.59, 0.55)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateX", "xformOp:scale"]
+        }
+
+        def Cylinder "OuterRing"
+        {
+            double radius = 0.5
+            uniform token axis = "X"
+            double height = 1
+            color3f[] primvars:displayColor = [(0.96, 0.97, 0.93)]
+            double3 xformOp:translate = (0, 0, 1.04)
+            double xformOp:rotateX = 0.000000
+            double3 xformOp:scale = (0.055, 0.4, 0.4)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateX", "xformOp:scale"]
+        }
+
+        def Cylinder "InnerRing"
+        {
+            double radius = 0.5
+            uniform token axis = "X"
+            double height = 1
+            color3f[] primvars:displayColor = [(0.023, 0.16, 0.81)]
+            double3 xformOp:translate = (0, 0, 1.04)
+            double xformOp:rotateX = 0.000000
+            double3 xformOp:scale = (0.06, 0.26, 0.26)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateX", "xformOp:scale"]
+        }
+
+        def Cylinder "Center"
+        {
+            double radius = 0.5
+            uniform token axis = "X"
+            double height = 1
+            color3f[] primvars:displayColor = [(0.96, 0.97, 0.93)]
+            double3 xformOp:translate = (0, 0, 1.04)
+            double xformOp:rotateX = 0.000000
+            double3 xformOp:scale = (0.065, 0.115, 0.115)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateX", "xformOp:scale"]
+        }
+    }
+}

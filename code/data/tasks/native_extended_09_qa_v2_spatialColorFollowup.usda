@@ -1,0 +1,75 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    upAxis = "Z"
+    subLayers = [@../worlds/scene_09_cbd_t_intersection_construction_sites.usda@]
+)
+
+def Xform "CraftBenchExtended"
+{
+    def Xform "WorkCabinet" (
+        prepend references = @../worlds/scene_08_commercial_street_bike_lane_dual_sidewalks.usda@</World/amenity_facilities_amenity_street_cabinet_8d7774bce0c44e8c84fcbfc84d866e7c_01>
+    )
+    {
+        matrix4d xformOp:transform:placement = ((1.0000000000, 0.0000000000, 0.0000000000, 0.0000000000), (0.0000000000, 0.0000000000, 1.0000000000, 0.0000000000), (0.0000000000, -1.0000000000, 0.0000000000, 0.0000000000), (-726.6300000000, 489.5700000000, 0.9788100000, 1.0000000000))
+        uniform token[] xformOpOrder = ["xformOp:transform:placement"]
+    }
+    def Xform "ServiceBollard" (
+        prepend references = @../worlds/scene_01_residential_street_dual_sidewalks_dense_bollards_trash_bags.usda@</World/barrier_access_control_barrier_bollard_3f8966e90c1640209ac998b82e82d372>
+    )
+    {
+        matrix4d xformOp:transform:placement = ((1.0000000000, 0.0000000000, 0.0000000000, 0.0000000000), (0.0000000000, 0.0000000000, 1.0000000000, 0.0000000000), (0.0000000000, -1.0000000000, 0.0000000000, 0.0000000000), (-741.0027174240, 491.0276543244, 0.8165830552, 1.0000000000))
+        uniform token[] xformOpOrder = ["xformOp:transform:placement"]
+    }
+    def Xform "WorksHydrant" (
+        prepend references = @../worlds/scene_08_commercial_street_bike_lane_dual_sidewalks.usda@</World/amenity_emergency_amenity_fire_hydrant_3c6b9e478ddd454cae78b598a70bcaff_01>
+    )
+    {
+        matrix4d xformOp:transform:placement = ((-1.0000000000, 0.0000000000, 0.0000000000, 0.0000000000), (-0.0000000000, -0.0000000000, 1.0000000000, 0.0000000000), (0.0000000000, 1.0000000000, 0.0000000000, 0.0000000000), (-721.3640226143, 491.2248534586, 0.9788100298, 1.0000000000))
+        uniform token[] xformOpOrder = ["xformOp:transform:placement"]
+    }
+    def Xform "WorksBasketCart" (
+        prepend references = @../worlds/scene_04_commercial_street_asymmetric_sidewalks_benches_bicycles.usda@</World/urban_object_misc_urban_objects_shopping_cart_5770a906c5004041b65604126e71b620>
+    )
+    {
+        matrix4d xformOp:transform:placement = ((0.7880106691, 0.6156615835, 0.0000000000, 0.0000000000), (-0.0000000000, 0.0000000000, 1.0000000000, 0.0000000000), (0.6156615835, -0.7880106691, 0.0000000000, 0.0000000000), (-727.4313564684, 492.2946677326, 0.9788100596, 1.0000000000))
+        uniform token[] xformOpOrder = ["xformOp:transform:placement"]
+    }
+        def Mesh "DiversionMarkings1"
+        {
+            uniform token subdivisionScheme = "none"
+            uniform bool doubleSided = true
+            color3f[] primvars:displayColor = [(0.9300000, 0.6900000, 0.0890000)]
+            point3f[] points = [(-727.2199200, 489.2531200, 0.9908100), (-727.0599200, 489.2531200, 0.9908100), (-727.0599200, 489.3001200, 0.9908100), (-727.2199200, 489.3001200, 0.9908100), (-727.1964200, 489.2766200, 0.9908100), (-727.1964200, 489.4366200, 0.9908100), (-727.2434200, 489.4366200, 0.9908100), (-727.2434200, 489.2766200, 0.9908100), (-726.0400800, 489.8868800, 0.9908100), (-726.2000800, 489.8868800, 0.9908100), (-726.2000800, 489.8398800, 0.9908100), (-726.0400800, 489.8398800, 0.9908100), (-726.0635800, 489.8633800, 0.9908100), (-726.0635800, 489.7033800, 0.9908100), (-726.0165800, 489.7033800, 0.9908100), (-726.0165800, 489.8633800, 0.9908100)]
+            int[] faceVertexCounts = [4, 4, 4, 4]
+            int[] faceVertexIndices = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+        }
+        def Mesh "DiversionMarkings2"
+        {
+            uniform token subdivisionScheme = "none"
+            uniform bool doubleSided = true
+            color3f[] primvars:displayColor = [(0.9300000, 0.6900000, 0.0890000)]
+            point3f[] points = [(-721.3617100, 493.5812800, 1.1170000), (-720.7982900, 493.5812800, 1.1170000), (-720.7982900, 493.6282800, 1.1170000), (-721.3617100, 493.6282800, 1.1170000)]
+            int[] faceVertexCounts = [4]
+            int[] faceVertexIndices = [0, 1, 2, 3]
+        }
+        def Mesh "DiversionMarkings3"
+        {
+            uniform token subdivisionScheme = "none"
+            uniform bool doubleSided = true
+            color3f[] primvars:displayColor = [(0.9300000, 0.6900000, 0.0890000)]
+            point3f[] points = [(-719.8551400, 490.0868200, 0.9908100), (-719.6951400, 490.0868200, 0.9908100), (-719.6951400, 490.1338200, 0.9908100), (-719.8551400, 490.1338200, 0.9908100), (-719.8316400, 490.1103200, 0.9908100), (-719.8316400, 490.2703200, 0.9908100), (-719.8786400, 490.2703200, 0.9908100), (-719.8786400, 490.1103200, 0.9908100), (-719.2448600, 490.7731800, 0.9908100), (-719.4048600, 490.7731800, 0.9908100), (-719.4048600, 490.7261800, 0.9908100), (-719.2448600, 490.7261800, 0.9908100), (-719.2683600, 490.7496800, 0.9908100), (-719.2683600, 490.5896800, 0.9908100), (-719.2213600, 490.5896800, 0.9908100), (-719.2213600, 490.7496800, 0.9908100)]
+            int[] faceVertexCounts = [4, 4, 4, 4]
+            int[] faceVertexIndices = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+        }
+        def Mesh "DiversionMarkings4"
+        {
+            uniform token subdivisionScheme = "none"
+            uniform bool doubleSided = true
+            color3f[] primvars:displayColor = [(0.9300000, 0.6900000, 0.0890000)]
+            point3f[] points = [(-726.6744400, 491.4697100, 0.9908100), (-726.5144400, 491.4697100, 0.9908100), (-726.5144400, 491.5167100, 0.9908100), (-726.6744400, 491.5167100, 0.9908100), (-726.6509400, 491.4932100, 0.9908100), (-726.6509400, 491.6532100, 0.9908100), (-726.6979400, 491.6532100, 0.9908100), (-726.6979400, 491.4932100, 0.9908100), (-725.5855600, 492.6902900, 0.9908100), (-725.7455600, 492.6902900, 0.9908100), (-725.7455600, 492.6432900, 0.9908100), (-725.5855600, 492.6432900, 0.9908100), (-725.6090600, 492.6667900, 0.9908100), (-725.6090600, 492.5067900, 0.9908100), (-725.5620600, 492.5067900, 0.9908100), (-725.5620600, 492.6667900, 0.9908100)]
+            int[] faceVertexCounts = [4, 4, 4, 4]
+            int[] faceVertexIndices = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+        }
+}

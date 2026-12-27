@@ -1,0 +1,39 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    upAxis = "Z"
+    subLayers = [@../worlds/scene_05_japanese_tourist_street_dual_sidewalks_blocked_by_vehicles.usda@]
+)
+
+def Xform "CraftBenchExtended"
+{
+    def Xform "VisitorBench" (
+        prepend references = </World/amenity_facilities_amenity_bench_aa0183f6bf584115a7d3edeec4d7dac9>
+    )
+    {
+        matrix4d xformOp:transform:placement = ((1.0000000000, 0.0000000000, 0.0000000000, 0.0000000000), (0.0000000000, 1.0000000000, -0.0000003714, 0.0000000000), (0.0000000000, 0.0000003714, 1.0000000000, 0.0000000000), (-702.7199999702, 489.6904129658, 1.1027077491, 1.0000000000))
+        uniform token[] xformOpOrder = ["xformOp:transform:placement"]
+    }
+    def Xform "VisitorBin" (
+        prepend references = </World/amenity_waste_management_amenity_trash_bin_c5d23e21daef4fc2a62704149f5f9af6>
+    )
+    {
+        matrix4d xformOp:transform:placement = ((-0.0055919287, 0.0082903757, 0.0000000000, 0.0000000000), (-0.0000000000, -0.0000000000, 0.0100000016, 0.0000000000), (0.0082903772, 0.0055919297, 0.0000000000, 0.0000000000), (-696.7256408073, 491.0174200389, 1.1027079619, 1.0000000000))
+        uniform token[] xformOpOrder = ["xformOp:transform:placement"]
+    }
+    def Xform "TrafficSign" (
+        prepend references = </World/amenity_traffic_signs_no_parking_sign_e9711685eaf84b78aaff96427871ef54>
+    )
+    {
+        matrix4d xformOp:transform:placement = ((-0.0099999998, -0.0000000003, 0.0000000000, 0.0000000000), (0.0000000000, -0.0000000000, 0.0100000016, 0.0000000000), (-0.0000000003, 0.0100000016, 0.0000000000, 0.0000000000), (-695.8147578741, 469.9468790766, 1.1086377571, 1.0000000000))
+        uniform token[] xformOpOrder = ["xformOp:transform:placement"]
+    }
+    def Xform "RoadBarrier" (
+        prepend references = </World/barrier_access_control_barrier_jersey_barrier_98eb203934b34104b8674c08d60a70f3_01>
+    )
+    {
+        matrix4d xformOp:transform:placement = ((0.0013840265, 0.0000000000, 0.0000000000, 0.0000000000), (0.0000000000, 0.0013840268, -0.0000000005, 0.0000000000), (0.0000000000, 0.0000000005, 0.0013840268, 0.0000000000), (-699.6939700174, 487.9925451289, 1.1027084214, 1.0000000000))
+        uniform token[] xformOpOrder = ["xformOp:transform:placement"]
+    }
+}

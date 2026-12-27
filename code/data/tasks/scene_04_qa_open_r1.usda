@@ -1,0 +1,132 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    upAxis = "Z"
+    subLayers = [@scene_04_path_detour.usda@]
+)
+
+over "CraftBenchTask"
+{
+    over "BluePickupSign"
+    {
+        def Xform "Pattern"
+        {
+            def Material "BackingInk"
+            {
+                token outputs:surface.connect = </CraftBenchTask/BluePickupSign/Pattern/BackingInk/Surface.outputs:surface>
+                def Shader "Surface"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    color3f inputs:diffuseColor = (0.0040000, 0.0060000, 0.0100000)
+                    int inputs:useSpecularWorkflow = 1
+                    color3f inputs:specularColor = (0, 0, 0)
+                    float inputs:roughness = 1
+                    token outputs:surface
+                }
+            }
+            def Mesh "Backing" (prepend apiSchemas = ["MaterialBindingAPI"])
+            {
+                rel material:binding = </CraftBenchTask/BluePickupSign/Pattern/BackingInk>
+                uniform bool doubleSided = false
+                uniform token subdivisionScheme = "none"
+                color3f[] primvars:displayColor = [(0.0040000, 0.0060000, 0.0100000)]
+                point3f[] points = [(-0.0270000, -0.0000000, 0.9840000), (-0.0270000, 0.6200000, 0.8033000), (-0.0270000, -0.6200000, 0.8033000), (-0.0270000, -0.6200000, 1.1647000), (-0.0270000, 0.6200000, 1.1647000)]
+                int[] faceVertexCounts = [3, 3, 3, 3]
+                int[] faceVertexIndices = [0, 1, 2, 0, 2, 3, 0, 3, 4, 0, 4, 1]
+            }
+            def Material "Symbol1Ink"
+            {
+                token outputs:surface.connect = </CraftBenchTask/BluePickupSign/Pattern/Symbol1Ink/Surface.outputs:surface>
+                def Shader "Surface"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    color3f inputs:diffuseColor = (0.6500000, 0.0004000, 0.0008000)
+                    int inputs:useSpecularWorkflow = 1
+                    color3f inputs:specularColor = (0, 0, 0)
+                    float inputs:roughness = 1
+                    token outputs:surface
+                }
+            }
+            def Mesh "Symbol1" (prepend apiSchemas = ["MaterialBindingAPI"])
+            {
+                rel material:binding = </CraftBenchTask/BluePickupSign/Pattern/Symbol1Ink>
+                uniform bool doubleSided = false
+                uniform token subdivisionScheme = "none"
+                color3f[] primvars:displayColor = [(0.6500000, 0.0004000, 0.0008000)]
+                point3f[] points = [(-0.0310000, 0.4650000, 0.9840000), (-0.0310000, 0.4650000, 1.1140000), (-0.0310000, 0.4990034, 1.0308016), (-0.0310000, 0.5886373, 1.0241722), (-0.0310000, 0.5200186, 0.9661234), (-0.0310000, 0.5414121, 0.8788278), (-0.0310000, 0.4650000, 0.9261500), (-0.0310000, 0.3885879, 0.8788278), (-0.0310000, 0.4099814, 0.9661234), (-0.0310000, 0.3413627, 1.0241722), (-0.0310000, 0.4309966, 1.0308016)]
+                int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+                int[] faceVertexIndices = [0, 1, 2, 0, 2, 3, 0, 3, 4, 0, 4, 5, 0, 5, 6, 0, 6, 7, 0, 7, 8, 0, 8, 9, 0, 9, 10, 0, 10, 1]
+            }
+            def Material "Symbol2Ink"
+            {
+                token outputs:surface.connect = </CraftBenchTask/BluePickupSign/Pattern/Symbol2Ink/Surface.outputs:surface>
+                def Shader "Surface"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    color3f inputs:diffuseColor = (0.0004000, 0.4700000, 0.0030000)
+                    int inputs:useSpecularWorkflow = 1
+                    color3f inputs:specularColor = (0, 0, 0)
+                    float inputs:roughness = 1
+                    token outputs:surface
+                }
+            }
+            def Mesh "Symbol2" (prepend apiSchemas = ["MaterialBindingAPI"])
+            {
+                rel material:binding = </CraftBenchTask/BluePickupSign/Pattern/Symbol2Ink>
+                uniform bool doubleSided = false
+                uniform token subdivisionScheme = "none"
+                color3f[] primvars:displayColor = [(0.0004000, 0.4700000, 0.0030000)]
+                point3f[] points = [(-0.0310000, 0.1550000, 0.9840000), (-0.0310000, 0.1998500, 0.8540000), (-0.0310000, 0.1101500, 0.8540000), (-0.0310000, 0.1101500, 0.9391500), (-0.0310000, 0.0250000, 0.9391500), (-0.0310000, 0.0250000, 1.0288500), (-0.0310000, 0.1101500, 1.0288500), (-0.0310000, 0.1101500, 1.1140000), (-0.0310000, 0.1998500, 1.1140000), (-0.0310000, 0.1998500, 1.0288500), (-0.0310000, 0.2850000, 1.0288500), (-0.0310000, 0.2850000, 0.9391500), (-0.0310000, 0.1998500, 0.9391500)]
+                int[] faceVertexCounts = [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3]
+                int[] faceVertexIndices = [0, 1, 2, 0, 2, 3, 0, 3, 4, 0, 4, 5, 0, 5, 6, 0, 6, 7, 0, 7, 8, 0, 8, 9, 0, 9, 10, 0, 10, 11, 0, 11, 12, 0, 12, 1]
+            }
+            def Material "Symbol3Ink"
+            {
+                token outputs:surface.connect = </CraftBenchTask/BluePickupSign/Pattern/Symbol3Ink/Surface.outputs:surface>
+                def Shader "Surface"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    color3f inputs:diffuseColor = (0.3200000, 0.0003000, 0.6500000)
+                    int inputs:useSpecularWorkflow = 1
+                    color3f inputs:specularColor = (0, 0, 0)
+                    float inputs:roughness = 1
+                    token outputs:surface
+                }
+            }
+            def Mesh "Symbol3" (prepend apiSchemas = ["MaterialBindingAPI"])
+            {
+                rel material:binding = </CraftBenchTask/BluePickupSign/Pattern/Symbol3Ink>
+                uniform bool doubleSided = false
+                uniform token subdivisionScheme = "none"
+                color3f[] primvars:displayColor = [(0.3200000, 0.0003000, 0.6500000)]
+                point3f[] points = [(-0.0310000, -0.1550000, 0.9840000), (-0.0310000, -0.0250000, 0.8540000), (-0.0310000, -0.2850000, 0.8540000), (-0.0310000, -0.1550000, 1.1140000)]
+                int[] faceVertexCounts = [3, 3, 3]
+                int[] faceVertexIndices = [0, 1, 2, 0, 2, 3, 0, 3, 1]
+            }
+            def Material "Symbol4Ink"
+            {
+                token outputs:surface.connect = </CraftBenchTask/BluePickupSign/Pattern/Symbol4Ink/Surface.outputs:surface>
+                def Shader "Surface"
+                {
+                    uniform token info:id = "UsdPreviewSurface"
+                    color3f inputs:diffuseColor = (0.6500000, 0.0004000, 0.0008000)
+                    int inputs:useSpecularWorkflow = 1
+                    color3f inputs:specularColor = (0, 0, 0)
+                    float inputs:roughness = 1
+                    token outputs:surface
+                }
+            }
+            def Mesh "Symbol4" (prepend apiSchemas = ["MaterialBindingAPI"])
+            {
+                rel material:binding = </CraftBenchTask/BluePickupSign/Pattern/Symbol4Ink>
+                uniform bool doubleSided = false
+                uniform token subdivisionScheme = "none"
+                color3f[] primvars:displayColor = [(0.6500000, 0.0004000, 0.0008000)]
+                point3f[] points = [(-0.0310000, -0.4650000, 0.9840000), (-0.0310000, -0.3350000, 0.8540000), (-0.0310000, -0.5950000, 0.8540000), (-0.0310000, -0.5950000, 1.1140000), (-0.0310000, -0.3350000, 1.1140000)]
+                int[] faceVertexCounts = [3, 3, 3, 3]
+                int[] faceVertexIndices = [0, 1, 2, 0, 2, 3, 0, 3, 4, 0, 4, 1]
+            }
+        }
+    }
+}

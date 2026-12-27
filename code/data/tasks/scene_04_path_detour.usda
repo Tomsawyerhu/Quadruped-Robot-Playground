@@ -1,0 +1,46 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    upAxis = "Z"
+    subLayers = [@../worlds/scene_04_commercial_street_asymmetric_sidewalks_benches_bicycles.usda@]
+)
+
+def Xform "CraftBenchTask"
+{
+    def Cube "DeliveryCrate" (
+        prepend apiSchemas = ["PhysicsCollisionAPI"]
+    )
+    {
+        bool physics:collisionEnabled = true
+        color3f[] primvars:displayColor = [(0.82, 0.32, 0.06)]
+        double size = 1
+        double3 xformOp:scale = (0.50, 0.34, 0.65)
+        double3 xformOp:translate = (-705.3, 490.75, 1.428017)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Xform "BluePickupSign"
+    {
+        double3 xformOp:translate = (-702, 490.75, 1.103017)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+
+        def Cube "Stand"
+        {
+            color3f[] primvars:displayColor = [(0.23, 0.21, 0.18)]
+            double size = 1
+            double3 xformOp:scale = (0.05, 0.05, 0.95)
+            double3 xformOp:translate = (0, 0, 0.475)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+
+        def Cube "SignFace"
+        {
+            color3f[] primvars:displayColor = [(0.03, 0.23, 0.76)]
+            double size = 1
+            double3 xformOp:scale = (0.04, 0.72, 0.52)
+            double3 xformOp:translate = (0, 0, 1.10)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+    }
+}

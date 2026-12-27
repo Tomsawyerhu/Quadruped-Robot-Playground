@@ -1,0 +1,175 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    upAxis = "Z"
+    subLayers = [@../worlds/scene_03_residential_street_dual_sidewalks_clean.usda@]
+)
+
+def Xform "CraftBenchTask"
+{
+    def Xform "RedToolbox"
+    {
+        double3 xformOp:translate = (-727.2200000, 486.1000000, 1.1755766)
+        double xformOp:rotateZ = 261.7142030
+        uniform token[] xformOpOrder = ["xformOp:translate","xformOp:rotateZ"]
+        def Cube "Body" (prepend apiSchemas = ["PhysicsCollisionAPI"])
+        {
+            double size = 1
+            color3f[] primvars:displayColor = [(0.8500000, 0.0180000, 0.0190000)]
+            double3 xformOp:translate = (0.0000000, 0.0000000, 0.1009400)
+            double3 xformOp:scale = (0.3560000, 0.1920000, 0.1998200)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+        def Cube "Seam"
+        {
+            double size = 1
+            color3f[] primvars:displayColor = [(0.0460000, 0.0550000, 0.0610000)]
+            double3 xformOp:translate = (0.0000000, 0.0000000, 0.1711860)
+            double3 xformOp:scale = (0.3620000, 0.1980000, 0.0170000)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+        def Cube "Flap"
+        {
+            double size = 1
+            color3f[] primvars:displayColor = [(0.8500000, 0.0180000, 0.0190000)]
+            double3 xformOp:translate = (0.0000000, 0.0000000, 0.1938460)
+            double3 xformOp:scale = (0.3620000, 0.1980000, 0.0337840)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+        def Cube "Handle0"
+        {
+            double size = 1
+            color3f[] primvars:displayColor = [(0.0460000, 0.0550000, 0.0610000)]
+            double3 xformOp:translate = (-0.0804560, 0.0000000, 0.2490000)
+            double3 xformOp:scale = (0.0220000, 0.0320000, 0.0990000)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+        def Cube "Buckle0"
+        {
+            double size = 1
+            color3f[] primvars:displayColor = [(0.3800000, 0.4200000, 0.4600000)]
+            double3 xformOp:translate = (-0.1157000, -0.1050000, 0.1668600)
+            double3 xformOp:scale = (0.0360000, 0.0180000, 0.0590000)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+        def Cube "Handle1"
+        {
+            double size = 1
+            color3f[] primvars:displayColor = [(0.0460000, 0.0550000, 0.0610000)]
+            double3 xformOp:translate = (0.0804560, 0.0000000, 0.2490000)
+            double3 xformOp:scale = (0.0220000, 0.0320000, 0.0990000)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+        def Cube "Buckle1"
+        {
+            double size = 1
+            color3f[] primvars:displayColor = [(0.3800000, 0.4200000, 0.4600000)]
+            double3 xformOp:translate = (0.1157000, -0.1050000, 0.1668600)
+            double3 xformOp:scale = (0.0360000, 0.0180000, 0.0590000)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+        def Cube "Grip"
+        {
+            double size = 1
+            color3f[] primvars:displayColor = [(0.0460000, 0.0550000, 0.0610000)]
+            double3 xformOp:translate = (0.0000000, 0.0000000, 0.3020000)
+            double3 xformOp:scale = (0.1806240, 0.0310000, 0.0240000)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+    }
+    def Xform "Bench"
+    {
+        double3 xformOp:translate = (-727.4939800, 487.6082200, 1.1755766)
+        double xformOp:rotateZ = -169.7040462
+        uniform token[] xformOpOrder = ["xformOp:translate","xformOp:rotateZ"]
+        def Cube "Screen" (prepend apiSchemas = ["PhysicsCollisionAPI"])
+        {
+            double size = 1
+            color3f[] primvars:displayColor = [(0.3400000, 0.1350000, 0.0580000)]
+            double3 xformOp:translate = (0.0000000, 0.0000000, 0.3325000)
+            double3 xformOp:scale = (0.6300000, 0.0700000, 0.6650000)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+        def Cube "Edge0"
+        {
+            double size = 1
+            color3f[] primvars:displayColor = [(0.3400000, 0.1350000, 0.0580000)]
+            double3 xformOp:translate = (-0.3020000, 0.0000000, 0.3325000)
+            double3 xformOp:scale = (0.0240000, 0.0860000, 0.6730000)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+        def Cube "Foot0"
+        {
+            double size = 1
+            color3f[] primvars:displayColor = [(0.0460000, 0.0550000, 0.0610000)]
+            double3 xformOp:translate = (-0.2690000, 0.0000000, 0.0200000)
+            double3 xformOp:scale = (0.0550000, 0.1700000, 0.0400000)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+        def Cube "Edge1"
+        {
+            double size = 1
+            color3f[] primvars:displayColor = [(0.3400000, 0.1350000, 0.0580000)]
+            double3 xformOp:translate = (0.3020000, 0.0000000, 0.3325000)
+            double3 xformOp:scale = (0.0240000, 0.0860000, 0.6730000)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+        def Cube "Foot1"
+        {
+            double size = 1
+            color3f[] primvars:displayColor = [(0.0460000, 0.0550000, 0.0610000)]
+            double3 xformOp:translate = (0.2690000, 0.0000000, 0.0200000)
+            double3 xformOp:scale = (0.0550000, 0.1700000, 0.0400000)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+        def Cube "Seat" (prepend apiSchemas = ["PhysicsCollisionAPI"])
+        {
+            double size = 1
+            color3f[] primvars:displayColor = [(0.3400000, 0.1350000, 0.0580000)]
+            double3 xformOp:translate = (0.0000000, -0.1420000, 0.3390000)
+            double3 xformOp:scale = (0.6400000, 0.2900000, 0.0500000)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+        def Cube "Leg0" (prepend apiSchemas = ["PhysicsCollisionAPI"])
+        {
+            double size = 1
+            color3f[] primvars:displayColor = [(0.0460000, 0.0550000, 0.0610000)]
+            double3 xformOp:translate = (-0.2540000, -0.2260000, 0.1550000)
+            double3 xformOp:scale = (0.0480000, 0.0590000, 0.3100000)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+        def Cube "Leg1" (prepend apiSchemas = ["PhysicsCollisionAPI"])
+        {
+            double size = 1
+            color3f[] primvars:displayColor = [(0.0460000, 0.0550000, 0.0610000)]
+            double3 xformOp:translate = (0.2540000, -0.2260000, 0.1550000)
+            double3 xformOp:scale = (0.0480000, 0.0590000, 0.3100000)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+        def Cube "Slat0"
+        {
+            double size = 1
+            color3f[] primvars:displayColor = [(0.5700000, 0.2550000, 0.1040000)]
+            double3 xformOp:translate = (0.0000000, -0.0420000, 0.4000000)
+            double3 xformOp:scale = (0.5750000, 0.0140000, 0.0840000)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+        def Cube "Slat1"
+        {
+            double size = 1
+            color3f[] primvars:displayColor = [(0.5700000, 0.2550000, 0.1040000)]
+            double3 xformOp:translate = (0.0000000, -0.0420000, 0.4970000)
+            double3 xformOp:scale = (0.5750000, 0.0140000, 0.0840000)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+        def Cube "Slat2"
+        {
+            double size = 1
+            color3f[] primvars:displayColor = [(0.5700000, 0.2550000, 0.1040000)]
+            double3 xformOp:translate = (0.0000000, -0.0420000, 0.5940000)
+            double3 xformOp:scale = (0.5750000, 0.0140000, 0.0840000)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+        }
+    }
+}

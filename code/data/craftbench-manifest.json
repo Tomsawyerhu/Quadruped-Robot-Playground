@@ -1,0 +1,93 @@
+{
+  "repo": "UCLA-VAIL/UrbanVerse-CraftBench-Sim-Ready",
+  "revision": "bfc880c5f0b604ae19484bb1f544a197376bb1a2",
+  "license": "CC BY-NC 4.0",
+  "stage": "Collected_export_version/export_version.usd",
+  "total_archive_bytes": 16775669760,
+  "scenes": [
+    {
+      "id": "scene_01_residential_street_dual_sidewalks_dense_bollards_trash_bags",
+      "number": "01",
+      "archive_path": "scene_01_residential_street_dual_sidewalks_dense_bollards_trash_bags/Collected_export_version.tar",
+      "archive_bytes": 401469440,
+      "archive_sha256": "6bb422ea8028e5b8a836fe880a8d5266250f5d94e3ada5497d4886e2d704c59c"
+    },
+    {
+      "id": "scene_02_residential_street_single_sidewalk_door_to_street_buildings",
+      "number": "02",
+      "archive_path": "scene_02_residential_street_single_sidewalk_door_to_street_buildings/Collected_export_version.tar",
+      "archive_bytes": 760023040,
+      "archive_sha256": "36d5002d02a97c4f1cb484f54ec0fb8718df0ab180b513ebf37a076167c287d4"
+    },
+    {
+      "id": "scene_03_residential_street_dual_sidewalks_clean",
+      "number": "03",
+      "archive_path": "scene_03_residential_street_dual_sidewalks_clean/Collected_export_version.tar",
+      "archive_bytes": 2779432960,
+      "archive_sha256": "cdde2cd17625b1217bfad32f511d731746c817b6e1cc11677a58d2e51a9c0b3a"
+    },
+    {
+      "id": "scene_04_commercial_street_asymmetric_sidewalks_benches_bicycles",
+      "number": "04",
+      "archive_path": "scene_04_commercial_street_asymmetric_sidewalks_benches_bicycles/Collected_export_version.tar",
+      "archive_bytes": 1038776320,
+      "archive_sha256": "fb07ed5cccc6d26729208a08739e37ce9452c5737a2f6816d06e157deaf6fe66"
+    },
+    {
+      "id": "scene_05_japanese_tourist_street_dual_sidewalks_blocked_by_vehicles",
+      "number": "05",
+      "archive_path": "scene_05_japanese_tourist_street_dual_sidewalks_blocked_by_vehicles/Collected_export_version.tar",
+      "archive_bytes": 1089628160,
+      "archive_sha256": "0cf3ef6a3e179bcc7d50be562c1ac3a5b2a878d88fae07a297e84336a9acab71"
+    },
+    {
+      "id": "scene_06_bar_street_dual_sidewalks_obstructed_fallen_scooters",
+      "number": "06",
+      "archive_path": "scene_06_bar_street_dual_sidewalks_obstructed_fallen_scooters/Collected_export_version.tar",
+      "archive_bytes": 941772800,
+      "archive_sha256": "cf8c5384700ee6588104afacceafd776e4c96ec5c32b93c52456c3dbe1e00322"
+    },
+    {
+      "id": "scene_07_narrow_alley_outdoor_dining",
+      "number": "07",
+      "archive_path": "scene_07_narrow_alley_outdoor_dining/Collected_export_version.tar",
+      "archive_bytes": 824555520,
+      "archive_sha256": "9c27dc4613e7e53955cbc12ee4db075808eb0a0c40d2457fdf168304e8f130e4"
+    },
+    {
+      "id": "scene_08_commercial_street_bike_lane_dual_sidewalks",
+      "number": "08",
+      "archive_path": "scene_08_commercial_street_bike_lane_dual_sidewalks/Collected_export_version.tar",
+      "archive_bytes": 1396080640,
+      "archive_sha256": "cd9b33df11213b4ca17fd598ecddd11f029e514bb6f46796891619ae4b35a64d"
+    },
+    {
+      "id": "scene_09_cbd_t_intersection_construction_sites",
+      "number": "09",
+      "archive_path": "scene_09_cbd_t_intersection_construction_sites/Collected_export_version.tar",
+      "archive_bytes": 2424074240,
+      "archive_sha256": "dd8d135fad24300c08e9f4cc461589eff5a9bbff5c101d363b61484f1ff03429"
+    },
+    {
+      "id": "scene_10_cbd_cross_intersection_diverse_obstacles",
+      "number": "10",
+      "archive_path": "scene_10_cbd_cross_intersection_diverse_obstacles/Collected_export_version.tar",
+      "archive_bytes": 2654464000,
+      "archive_sha256": "34b7a4ba5e25aad6f4814403b78ee1af12a64b10e194e73d7075f6a433a1d324"
+    },
+    {
+      "id": "scene_11_urban_park_dogs_sports_area",
+      "number": "11",
+      "archive_path": "scene_11_urban_park_dogs_sports_area/Collected_export_version.tar",
+      "archive_bytes": 1414502400,
+      "archive_sha256": "2d6e83b0664f66739c94059d01f50c8f3a1d43a76a53836517ad9358d8a57de9"
+    },
+    {
+      "id": "scene_12_courtyard_plaza_central_fountain",
+      "number": "12",
+      "archive_path": "scene_12_courtyard_plaza_central_fountain/Collected_export_version.tar",
+      "archive_bytes": 1050890240,
+      "archive_sha256": "1d29b28077b254359df02ec502fa8c7823863113fe5121f296c16966bfe0e562"
+    }
+  ]
+}

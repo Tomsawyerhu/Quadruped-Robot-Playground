@@ -1,0 +1,46 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    upAxis = "Z"
+    subLayers = [@../worlds/scene_08_commercial_street_bike_lane_dual_sidewalks.usda@]
+)
+
+def Xform "CraftBenchExtended"
+{
+    def Xform "CycleLaneCabinet" (
+        prepend references = </World/amenity_facilities_amenity_street_cabinet_8d7774bce0c44e8c84fcbfc84d866e7c_01>
+    )
+    {
+        matrix4d xformOp:transform:placement = ((1.0000000000, 0.0000000000, 0.0000000000, 0.0000000000), (0.0000000000, 0.0000000000, 1.0000000000, 0.0000000000), (0.0000000000, -1.0000000000, 0.0000000000, 0.0000000000), (-709.3300000000, 487.7900000000, 1.0843670000, 1.0000000000))
+        uniform token[] xformOpOrder = ["xformOp:transform:placement"]
+    }
+    def Xform "CycleLaneBin" (
+        prepend references = </World/amenity_waste_management_amenity_trash_bin_c5d23e21daef4fc2a62704149f5f9af6>
+    )
+    {
+        matrix4d xformOp:transform:placement = ((-0.0055919287, 0.0082903757, 0.0000000000, 0.0000000000), (-0.0000000000, -0.0000000000, 0.0100000016, 0.0000000000), (0.0082903772, 0.0055919297, 0.0000000000, 0.0000000000), (-706.1592397658, 481.2658106733, 1.0843669619, 1.0000000000))
+        uniform token[] xformOpOrder = ["xformOp:transform:placement"]
+    }
+    def Xform "StreetHydrant" (
+        prepend references = </World/amenity_emergency_amenity_fire_hydrant_3c6b9e478ddd454cae78b598a70bcaff_01>
+    )
+    {
+        matrix4d xformOp:transform:placement = ((-1.0000000000, 0.0000000000, 0.0000000000, 0.0000000000), (-0.0000000000, -0.0000000000, 1.0000000000, 0.0000000000), (0.0000000000, 1.0000000000, 0.0000000000, 0.0000000000), (-709.8440226143, 488.2148534586, 1.0843670298, 1.0000000000))
+        uniform token[] xformOpOrder = ["xformOp:transform:placement"]
+    }
+    def Xform "StreetBasketCart" (
+        prepend references = @../worlds/scene_04_commercial_street_asymmetric_sidewalks_benches_bicycles.usda@</World/urban_object_misc_urban_objects_shopping_cart_5770a906c5004041b65604126e71b620>
+    )
+    {
+        matrix4d xformOp:transform:placement = ((0.7880106691, 0.6156615835, 0.0000000000, 0.0000000000), (-0.0000000000, 0.0000000000, 1.0000000000, 0.0000000000), (0.6156615835, -0.7880106691, 0.0000000000, 0.0000000000), (-707.8213564684, 487.6546677326, 1.0843670596, 1.0000000000))
+        uniform token[] xformOpOrder = ["xformOp:transform:placement"]
+    }
+    def Xform "MarkedAccessPost" (
+        prepend references = @../worlds/scene_01_residential_street_dual_sidewalks_dense_bollards_trash_bags.usda@</World/barrier_access_control_barrier_bollard_3f8966e90c1640209ac998b82e82d372>
+    )
+    {
+        matrix4d xformOp:transform:placement = ((1.0000000000, 0.0000000000, 0.0000000000, 0.0000000000), (0.0000000000, 0.0000000000, 1.0000000000, 0.0000000000), (0.0000000000, -1.0000000000, 0.0000000000, 0.0000000000), (-727.2327174240, 484.2176543244, 0.9221400552, 1.0000000000))
+        uniform token[] xformOpOrder = ["xformOp:transform:placement"]
+    }
+}

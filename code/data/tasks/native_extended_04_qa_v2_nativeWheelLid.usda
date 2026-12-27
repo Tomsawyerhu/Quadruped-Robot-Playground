@@ -1,0 +1,39 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    upAxis = "Z"
+    subLayers = [@../worlds/scene_04_commercial_street_asymmetric_sidewalks_benches_bicycles.usda@]
+)
+
+def Xform "CraftBenchExtended"
+{
+    def Xform "StreetCabinet" (
+        prepend references = </World/amenity_facilities_amenity_street_cabinet_62d0ff9528b448c682d84897a3fda876>
+    )
+    {
+        matrix4d xformOp:transform:placement = ((-0.0000000342, 1.0000000000, 0.0000000000, 0.0000000000), (-0.0000000000, -0.0000000000, 1.0000000000, 0.0000000000), (1.0000000000, 0.0000000342, 0.0000000000, 0.0000000000), (-706.1000000000, 489.0900000000, 1.1028992339, 1.0000000000))
+        uniform token[] xformOpOrder = ["xformOp:transform:placement"]
+    }
+    def Xform "Postbox" (
+        prepend references = </World/amenity_public_service_amenity_postbox_0c19bbe155ac495f8a3f26c6f4d7e174>
+    )
+    {
+        matrix4d xformOp:transform:placement = ((1.0000000000, 0.0000000000, 0.0000000000, 0.0000000000), (0.0000000000, 0.0000000000, 1.0000000000, 0.0000000000), (0.0000000000, -1.0000000000, 0.0000000000, 0.0000000000), (-704.8681321064, 491.0515840559, 2.4426551140, 1.0000000000))
+        uniform token[] xformOpOrder = ["xformOp:transform:placement"]
+    }
+    def Xform "FireHydrant" (
+        prepend references = </World/amenity_emergency_amenity_fire_hydrant_3c6b9e478ddd454cae78b598a70bcaff>
+    )
+    {
+        matrix4d xformOp:transform:placement = ((-1.0000000000, 0.0000000000, 0.0000000000, 0.0000000000), (-0.0000000000, -0.0000000000, 1.0000000000, 0.0000000000), (0.0000000000, 1.0000000000, 0.0000000000, 0.0000000000), (-704.9600000149, 491.7100000000, 1.1030170298, 1.0000000000))
+        uniform token[] xformOpOrder = ["xformOp:transform:placement"]
+    }
+    def Xform "CollectionBin" (
+        prepend references = @../worlds/scene_01_residential_street_dual_sidewalks_dense_bollards_trash_bags.usda@</World/amenity_waste_management_amenity_trash_bin_3dd189aba5534ed79fcfabae1b282595>
+    )
+    {
+        matrix4d xformOp:transform:placement = ((-0.0099619477, 0.0008715575, 0.0000000000, 0.0000000000), (-0.0000000000, 0.0000000000, -0.0100000016, 0.0000000000), (-0.0008715577, -0.0099619495, -0.0000000000, 0.0000000000), (-704.4513284092, 489.0971245975, 1.1030171907, 1.0000000000))
+        uniform token[] xformOpOrder = ["xformOp:transform:placement"]
+    }
+}
