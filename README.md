@@ -19,6 +19,7 @@ Official benchmark suite, simulation runtime, and evaluation framework for **Qua
    - [Experiment 4: Cross-Paradigm Transfer to Action-as-Policy](#experiment-4-cross-paradigm-transfer-to-action-as-policy)
 8. [Offline Metric Computation & 6-Sheet Excel Reproduction](#8-offline-metric-computation--6-sheet-excel-reproduction)
 9. [Benchmark Tasks, Scoring Rules, and Safety Metrics](#9-benchmark-tasks-scoring-rules-and-safety-metrics)
+10. [Acknowledgments](#10-acknowledgments)
 
 ---
 
@@ -442,3 +443,9 @@ All three safety metrics are sample-level (episode-level) incidence rates (% of 
 - **Fall Rate (`FR`, %)**: Body tilt exceeding $80^\circ$ continuously for $\ge 0.20\text{ s}$ (`terminal_reason == "fallen"`), which immediately terminates the episode as a failure.
 - **Chassis Collision Rate (`CCR`, %)**: Episodes with `base_contact_samples > 0` (net contact force on the Go2 `base` body exceeding $15\text{ N}$, i.e., $\|F\|^2 > 225\text{ N}^2$).
 - **Obstacle Contact Rate (`OCR`, %)**: Episodes with `contact_pairs > 0` (any non-foot or non-terrain PhysX rigid-body contact pair between the robot and scene obstacles; collisions do not terminate the episode unless the robot falls).
+
+---
+
+## 10. Acknowledgments
+
+We thank the [UrbanVerse](https://urbanverseproject.github.io/) team for making the 12 CraftBench scenes available. We built all 108 tasks in QuadrupedCodeBench using these environments.
